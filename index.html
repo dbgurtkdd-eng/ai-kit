@@ -1,0 +1,1688 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>원데이 AI 실습 키트 · 유혁상 | 강의에서 쓰던 파일을 그대로</title>
+<meta name="description" content="지저분한 표·POS 매출·포트폴리오를 30분에 정리하는 자습 키트 3종. 실습 데이터 94~144행, 복붙 프롬프트 26·24·22개, 인터랙티브 웹교재. 유혁상.">
+<meta property="og:title" content="듣고 끝나는 강의 대신, 손에 남는 실습 파일">
+<meta property="og:description" content="원데이 AI 실습 키트 3종 — 데이터 정리실 · 가게의 숫자 · 나의 첫 홈페이지. 19,000원부터. 2026년 기업 교육 현역 강사가 만든 자습 키트.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://dbgurtkdd-eng.github.io/ai-kit/">
+<meta property="og:site_name" content="AI WORKROOM · 원데이 AI 실습 키트">
+<meta property="og:image" content="https://dbgurtkdd-eng.github.io/ai-kit/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="원데이 AI 실습 키트 3종 — 데이터 정리실 · 가게의 숫자 · 나의 첫 홈페이지">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="듣고 끝나는 강의 대신, 손에 남는 실습 파일">
+<meta name="twitter:description" content="원데이 AI 실습 키트 3종 · 19,000원부터 · 기업 교육 현역 강사 유혁상">
+<meta name="twitter:image" content="https://dbgurtkdd-eng.github.io/ai-kit/og-image.png">
+<link rel="canonical" href="https://dbgurtkdd-eng.github.io/ai-kit/">
+<meta name="theme-color" content="#f7f4ed">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<script>document.documentElement.className += ' js';</script>
+<style>
+/* ============================================================
+   원데이 AI 실습 키트 · 판매 랜딩페이지 (프로토타입 v1.0)
+   브랜드: 유혁상 AI CREATOR — 종이/크림 바탕, 테라코타 포인트
+   ============================================================ */
+:root{
+  --paper:#f7f4ed;
+  --paper-2:#efe9df;
+  --card:#fffdf9;
+  --ink:#14110d;
+  --ink-2:#4a443b;
+  --ink-soft:#4a443b;
+  --muted:#6b6157;
+  --line:#ddd4c6;
+  --line-2:#e8e1d5;
+  --accent:#c8451d;
+  --accent-soft:#f7e3d9;
+  --accent-deep:#8f2f11;
+  --blue:#1f5cbb;
+  --blue-soft:#eaf0fa;
+  --green:#2f6b4f;
+  --green-soft:#e6f0e9;
+  --night:#14110d;
+  --night-2:#1e1a15;
+  --night-text:#efe9df;
+  --night-muted:#a99f8f;
+  --radius:20px;
+  --maxw:1180px;
+  --pad:clamp(20px,5vw,64px);
+  --shadow:0 24px 60px -42px rgba(30,22,10,.5);
+  --shadow-soft:0 10px 30px -22px rgba(30,22,10,.4);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  font-size:17px;line-height:1.76;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  word-break:keep-all;overflow-x:hidden;
+}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4{margin:0;line-height:1.24;letter-spacing:-.035em;font-weight:800}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:absolute;left:16px;top:-60px;background:var(--ink);color:var(--night-text);padding:10px 16px;border-radius:8px;z-index:200;text-decoration:none;font-size:14px;transition:top .2s}
+.skip:focus{top:12px}
+
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 var(--pad)}
+section{scroll-margin-top:78px}
+.hero__grid>*,.why__grid>*,.kitpanel__in>*,.demo__grid>*,.inside__grid>*,.plans>*,.inst__grid>*,.contact__grid>*,.b2b>*{min-width:0}
+.eyebrow{
+  font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);
+  font-weight:600;display:flex;align-items:center;gap:10px;
+}
+.eyebrow::before{content:"";width:24px;height:1px;background:var(--accent);display:inline-block;flex:none}
+.eyebrow--night{color:var(--night-muted)}
+.sec{padding:clamp(64px,8.5vw,120px) 0}
+.sec--tight{padding:clamp(48px,6vw,80px) 0}
+.sec__head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,23em);gap:clamp(18px,3.2vw,52px);align-items:end}
+.sec__head h2{font-size:clamp(1.5rem,3vw,2.4rem);letter-spacing:-.04em;margin-top:14px}
+.sec__head p{color:var(--ink-2);font-size:15.5px;line-height:1.9}
+@media(max-width:860px){.sec__head{grid-template-columns:1fr;align-items:start}}
+.rule{height:1px;background:var(--line);margin:32px 0 0}
+.lede{color:var(--ink-2);font-size:15.5px;line-height:1.95}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  border:1px solid transparent;border-radius:999px;padding:13px 22px;
+  font-size:14.5px;font-weight:700;letter-spacing:-.01em;text-decoration:none;
+  cursor:pointer;transition:transform .18s ease,background .18s ease,color .18s ease,border-color .18s ease,box-shadow .18s ease;
+  background:none;text-align:center;line-height:1.3;
+}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(0)}
+.btn--accent{background:var(--accent);color:#fff9f4;box-shadow:0 10px 24px -16px rgba(200,69,29,.85)}
+.btn--accent:hover{background:#b23c17}
+.btn--ghost{border-color:var(--line);background:rgba(255,253,249,.7);color:var(--ink)}
+.btn--ghost:hover{border-color:var(--ink);background:#fff}
+.btn--line{border-color:var(--line);background:transparent;color:var(--ink-2)}
+.btn--line:hover{border-color:var(--ink);color:var(--ink)}
+.btn--night{background:var(--night-text);color:var(--night)}
+.btn--night:hover{background:#fff}
+.btn--sm{padding:10px 16px;font-size:13.5px}
+.btn--wide{width:100%}
+.btn__arrow{font-size:1em;transition:transform .18s}
+.btn:hover .btn__arrow{transform:translateX(2px)}
+
+/* ---------- nav ---------- */
+.nav{
+  position:sticky;top:0;z-index:80;
+  background:rgba(247,244,237,.86);
+  backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);
+  border-bottom:1px solid var(--line-2);
+}
+.nav__in{display:flex;align-items:center;justify-content:space-between;gap:20px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.brand__mark{width:30px;height:30px;border-radius:9px;background:var(--ink);display:grid;place-items:center;flex:none}
+.brand__mark i{width:9px;height:9px;border-radius:50%;background:var(--accent);display:block}
+.brand__tx{display:flex;flex-direction:column;line-height:1.2;min-width:0}
+.brand__tx b{font-size:14.5px;letter-spacing:-.02em;font-weight:800}
+.brand__tx span{font-size:10px;letter-spacing:.12em;color:var(--muted);font-weight:600;margin-top:2px;text-transform:uppercase}
+.nav__links{display:flex;gap:24px;font-size:14px;align-items:center}
+.nav__links a{text-decoration:none;color:var(--ink-2);padding:4px 0;position:relative}
+.nav__links a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--accent);transition:right .25s}
+.nav__links a:hover::after{right:0}
+.nav__cta{display:flex;align-items:center;gap:10px;flex:none}
+@media(max-width:900px){.nav__links{display:none}}
+@media(max-width:520px){.nav__cta .btn{padding:10px 15px;font-size:13px}}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(40px,6vw,80px) 0 clamp(52px,6.5vw,96px);
+  background:
+    radial-gradient(1000px 460px at 84% -8%, rgba(31,92,187,.07), transparent 62%),
+    radial-gradient(720px 420px at -4% 14%, rgba(200,69,29,.07), transparent 62%),
+    var(--paper);
+}
+.hero__grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0 ,.92fr);gap:clamp(28px,4.5vw,64px);align-items:center}
+@media(max-width:940px){.hero__grid{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(1.85rem,4.2vw,3.35rem);letter-spacing:-.045em;line-height:1.18;margin:26px 0 0;max-width:17em}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 63%, var(--accent-soft) 63%);padding:0 .04em}
+.hero__lead{margin-top:22px;font-size:clamp(15px,1.45vw,16.5px);color:var(--ink-2);line-height:1.92;max-width:34em}
+.hero__actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.hero__chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.hero__chips li{
+  font-size:12.5px;color:var(--ink-2);border:1px solid var(--line);border-radius:999px;
+  padding:7px 14px;background:rgba(255,253,249,.65);letter-spacing:-.005em;
+}
+.hero__chips li b{font-weight:700;color:var(--ink)}
+
+/* package visual */
+.pack{position:relative;padding:8px 4px 20px;isolation:isolate}
+.pack__glow{position:absolute;inset:8% 6% 12%;background:radial-gradient(closest-side,rgba(200,69,29,.14),transparent 72%);filter:blur(12px);z-index:-1}
+.pack__stack{position:relative;display:grid;gap:10px;max-width:400px;margin:0 auto}
+.pack__card{
+  position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:15px 16px;display:grid;grid-template-columns:36px 1fr auto;gap:12px;align-items:center;
+  box-shadow:var(--shadow-soft);
+}
+.pack__card:nth-child(2){transform:translateX(10px)}
+.pack__card:nth-child(3){transform:translateX(-6px)}
+.pack__card:nth-child(4){transform:translateX(14px)}
+.pack__no{
+  width:36px;height:36px;border-radius:9px;display:grid;place-items:center;
+  font-size:12px;font-weight:800;letter-spacing:.02em;
+  background:var(--paper-2);color:var(--ink-2);border:1px solid var(--line-2);
+}
+.pack__card:nth-child(1) .pack__no{background:var(--accent-soft);color:var(--accent-deep);border-color:#e8c3b3}
+.pack__card:nth-child(4) .pack__no{background:var(--blue-soft);color:#1a4a94;border-color:#cddcf3}
+.pack__t{font-size:14px;font-weight:700;letter-spacing:-.02em;line-height:1.35}
+.pack__t span{display:block;font-size:11.5px;font-weight:500;color:var(--muted);margin-top:3px;letter-spacing:0}
+.pack__n{font-size:11.5px;color:var(--ink-2);font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.pack__n b{display:block;font-size:14px;font-weight:800;color:var(--ink)}
+.pack__tag{
+  display:flex;align-items:center;gap:8px;width:max-content;margin:20px auto 0;
+  background:var(--ink);color:var(--night-text);
+  border-radius:999px;padding:9px 16px;font-size:12.5px;font-weight:700;letter-spacing:-.01em;
+  box-shadow:0 14px 30px -18px rgba(0,0,0,.6);
+}
+.pack__tag i{font-style:normal;color:var(--night-muted);font-weight:500;margin-right:5px}
+.pack__foot{text-align:center;font-size:11.5px;color:var(--muted);margin-top:9px;letter-spacing:.01em}
+@media(max-width:430px){
+  .pack__card{grid-template-columns:30px 1fr auto;gap:9px;padding:13px 14px}
+  .pack__no{width:30px;height:30px;font-size:11px;border-radius:8px}
+  .pack__t{font-size:13px}
+  .pack__t span{display:none}
+  .pack__n{font-size:10.5px}
+  .pack__n b{font-size:12.5px}
+}
+
+/* ---------- stats ---------- */
+.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,253,249,.5)}
+.stats__grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:26px 22px;border-left:1px solid var(--line-2)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat b{display:block;font-size:clamp(1.4rem,2.6vw,2rem);letter-spacing:-.04em;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.1}
+.stat b .u{display:inline;font-size:.46em;color:var(--muted);font-weight:700;letter-spacing:0;margin-left:.12em;vertical-align:.1em}
+.stat span{display:block;font-size:11.5px;color:var(--muted);margin-top:4px;letter-spacing:.03em}
+@media(max-width:680px){
+  .stats__grid{grid-template-columns:repeat(2,1fr)}
+  .stat{border-left:0;padding:20px 0}
+  .stat:nth-child(-n+2){border-bottom:1px solid var(--line-2)}
+  .stat:nth-child(even){padding-left:16px;border-left:1px solid var(--line-2)}
+}
+
+/* ---------- why ---------- */
+.why__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,28px);margin-top:38px}
+@media(max-width:860px){.why__grid{grid-template-columns:1fr}}
+.why__card{background:var(--card);border:1px solid var(--line-2);border-radius:var(--radius);padding:26px 24px 24px;box-shadow:var(--shadow-soft)}
+.why__no{font-size:11px;letter-spacing:.16em;color:var(--accent);font-weight:800}
+.why__card h3{font-size:1.06rem;margin-top:12px;letter-spacing:-.03em}
+.why__card p{font-size:14px;color:var(--ink-2);line-height:1.85;margin-top:10px}
+.why__foot{margin-top:26px;padding-top:22px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px 22px;align-items:baseline;justify-content:space-between}
+.why__foot p{font-size:13.5px;color:var(--muted)}
+.why__foot b{color:var(--ink);font-weight:700}
+
+/* ---------- kits (tabs) ---------- */
+.kits{background:linear-gradient(180deg,var(--paper-2),var(--paper));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:8px;margin-top:30px;flex-wrap:wrap}
+.tab{
+  border:1px solid var(--line);background:rgba(255,253,249,.6);border-radius:999px;
+  padding:11px 18px;font-size:14px;font-weight:600;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:8px;transition:all .18s ease;
+}
+.tab b{font-size:11px;letter-spacing:.08em;color:var(--muted);font-weight:800}
+.tab:hover{border-color:var(--ink);color:var(--ink)}
+.tab[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:var(--night-text)}
+.tab[aria-selected="true"] b{color:var(--accent)}
+.kitpanel{
+  display:none;margin-top:22px;background:var(--card);border:1px solid var(--line);
+  border-radius:calc(var(--radius) + 6px);box-shadow:var(--shadow);overflow:hidden;
+}
+.kitpanel.is-active{display:block;animation:fadeUp .35s ease both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.kitpanel__in{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr)}
+@media(max-width:900px){.kitpanel__in{grid-template-columns:1fr}}
+.kitpanel__main{padding:clamp(24px,3.4vw,44px)}
+.kitpanel__side{padding:clamp(24px,3.4vw,40px);background:var(--paper);border-left:1px solid var(--line-2);display:flex;flex-direction:column}
+@media(max-width:900px){.kitpanel__side{border-left:0;border-top:1px solid var(--line-2)}}
+.kit__tag{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--accent);text-transform:uppercase}
+.kit__tag i{width:6px;height:6px;border-radius:50%;background:var(--accent);display:block}
+.kitpanel h3{font-size:clamp(1.4rem,2.6vw,2rem);margin-top:12px;letter-spacing:-.04em}
+.kit__one{margin-top:12px;font-size:15.5px;color:var(--ink-2);line-height:1.86;max-width:32em}
+.kit__cols{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:26px;padding-top:24px;border-top:1px solid var(--line-2)}
+@media(max-width:620px){.kit__cols{grid-template-columns:1fr;gap:20px}}
+.kit__cols h4{font-size:12px;letter-spacing:.12em;color:var(--muted);font-weight:700;text-transform:uppercase}
+.kit__cols ul{margin-top:12px;display:grid;gap:9px}
+.kit__cols li{font-size:14px;color:var(--ink-2);line-height:1.65;padding-left:15px;position:relative}
+.kit__cols li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--line);border:1px solid #c9bfae}
+.kit__cols li b{color:var(--ink);font-weight:700}
+.kit__result{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.kit__result span{font-size:12.5px;border:1px solid #e6c3b4;background:var(--accent-soft);color:var(--accent-deep);border-radius:7px;padding:6px 11px;font-weight:600}
+.side__h{font-size:12px;letter-spacing:.12em;color:var(--muted);font-weight:700;text-transform:uppercase}
+.side__list{margin-top:14px;display:grid;gap:0}
+.side__list li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--line-2);font-size:13.5px;color:var(--ink-2)}
+.side__list li:first-child{border-top:0;padding-top:0}
+.side__list b{font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.side__price{margin-top:auto;padding-top:22px}
+.side__price .from{font-size:12px;color:var(--muted)}
+.side__price .amt{font-size:clamp(1.5rem,3vw,2rem);font-weight:800;letter-spacing:-.04em;line-height:1.1;font-variant-numeric:tabular-nums}
+.side__price .amt small{font-size:.5em;font-weight:600;color:var(--muted);margin-left:4px;letter-spacing:0}
+.side__actions{display:grid;gap:8px;margin-top:14px}
+.side__note{font-size:11.5px;color:var(--muted);margin-top:12px;line-height:1.6}
+
+/* ---------- compare table ---------- */
+.tablewrap{overflow-x:auto;margin-top:32px;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);scrollbar-width:thin;max-width:100%}
+.tablewrap::-webkit-scrollbar{height:8px}
+.tablewrap::-webkit-scrollbar-thumb{background:#cfc4b2;border-radius:8px}
+table.cmp{width:100%;border-collapse:collapse;min-width:720px;font-size:14px}
+table.cmp th,table.cmp td{text-align:left;padding:15px 18px;border-bottom:1px solid var(--line-2);vertical-align:top}
+table.cmp thead th{background:var(--paper-2);font-size:12.5px;letter-spacing:.04em;color:var(--ink-2);font-weight:700;border-bottom:1px solid var(--line)}
+table.cmp thead th:first-child{width:132px}
+table.cmp tbody th{font-weight:700;color:var(--ink);background:rgba(255,253,249,.72);border-right:1px solid var(--line-2);font-size:13px}
+table.cmp td{color:var(--ink-2);line-height:1.65}
+table.cmp tr:last-child th,table.cmp tr:last-child td{border-bottom:0}
+table.cmp td b{color:var(--ink);font-weight:700}
+table.cmp .pricecell{font-variant-numeric:tabular-nums;font-weight:700;color:var(--ink)}
+.table-note{font-size:12.5px;color:var(--muted);margin-top:12px}
+@media(max-width:680px){.tablewrap{position:relative}table.cmp tbody th{position:sticky;left:0;z-index:2;box-shadow:1px 0 0 var(--line-2)}}
+
+/* mobile-only comparison cards */
+.cmp-cards{display:none}
+@media(max-width:680px){
+  .tablewrap{display:none}
+  .cmp-cards{display:grid;gap:12px;margin-top:24px}
+}
+.cmpc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 18px;box-shadow:var(--shadow-soft)}
+.cmpc__head{display:flex;align-items:baseline;gap:9px;padding-bottom:12px;border-bottom:1px solid var(--line-2)}
+.cmpc__head b{font-size:16px;letter-spacing:-.03em}
+.cmpc__head span{font-size:10.5px;letter-spacing:.1em;color:var(--accent);font-weight:800}
+.cmpc dl{display:grid;grid-template-columns:84px 1fr;gap:0;margin:0}
+.cmpc dt{margin:0;padding:9px 0;font-size:11.5px;color:var(--muted);font-weight:700;border-bottom:1px solid var(--line-2)}
+.cmpc dd{margin:0;padding:9px 0;font-size:13px;color:var(--ink-2);line-height:1.6;border-bottom:1px solid var(--line-2)}
+.cmpc dl > :nth-last-child(-n+2){border-bottom:0}
+.cmpc dd b{color:var(--ink);font-weight:700}
+
+/* ---------- demo ---------- */
+.demo{background:var(--night);color:var(--night-text)}
+.demo .sec__head h2{color:#fbf7f0}
+.demo .sec__head p{color:var(--night-muted)}
+.demo .eyebrow{color:var(--night-muted)}
+.demo__grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,2.8vw,34px);margin-top:34px;align-items:start}
+@media(max-width:940px){.demo__grid{grid-template-columns:1fr}}
+.panel{background:#1c1813;border:1px solid #322b22;border-radius:16px;overflow:hidden}
+.panel__bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid #322b22;background:#211d17}
+.panel__file{display:flex;align-items:center;gap:9px;font-size:12.5px;color:#cfc4b4;min-width:0}
+.panel__file i{font-style:normal;background:#3a3128;color:#e4d9c8;border-radius:4px;padding:2px 6px;font-size:10px;font-weight:700;letter-spacing:.04em;flex:none}
+.panel__file span{color:#8f8577;font-size:11px}
+.panel__meta{font-size:11px;color:#8f8577;white-space:nowrap}
+.dtoggles{display:flex;gap:6px;padding:12px 16px 0}
+.dtoggle{
+  border:1px solid #3a3128;background:transparent;color:#b7ab99;border-radius:999px;
+  padding:7px 14px;font-size:12.5px;font-weight:600;cursor:pointer;transition:all .15s;
+}
+.dtoggle[aria-pressed="true"]{background:var(--night-text);border-color:var(--night-text);color:var(--night)}
+.dtablewrap{overflow-x:auto;padding:12px 16px 8px}
+table.dt{border-collapse:collapse;width:100%;min-width:520px;font-size:12.5px}
+table.dt th{text-align:left;font-size:11px;letter-spacing:.04em;color:#8f8577;font-weight:600;padding:7px 9px;border-bottom:1px solid #322b22;white-space:nowrap}
+table.dt td{padding:8px 9px;border-bottom:1px solid #241f18;color:#ddd2c1;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.dt tr:last-child td{border-bottom:0}
+table.dt td.bad{background:rgba(200,69,29,.16);color:#f0b49c;border-radius:3px}
+table.dt td.ok{color:#bfe0cb}
+.dup{display:inline-block;margin-left:6px;font-size:10px;padding:1px 5px;border-radius:3px;background:rgba(200,69,29,.24);color:#f3bda8;font-weight:700;vertical-align:1px}
+.panel__foot{display:flex;flex-wrap:wrap;gap:6px;padding:12px 16px 16px;border-top:1px solid #241f18;margin-top:4px}
+.pill{font-size:10.5px;border:1px solid #3a3128;color:#b7ab99;border-radius:999px;padding:3px 9px}
+.pill--hot{border-color:#6d3a25;color:#eab49c;background:rgba(200,69,29,.12)}
+.demo__state{display:none}
+.demo__state.is-active{display:block}
+.demo__hint{font-size:12px;color:var(--night-muted);margin-top:12px;line-height:1.7}
+.promptbox{background:#1c1813;border:1px solid #322b22;border-radius:16px;overflow:hidden;position:sticky;top:84px}
+@media(max-width:940px){.promptbox{position:static}}
+.promptbox__head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;border-bottom:1px solid #322b22}
+.promptbox__head p{font-size:12px;letter-spacing:.1em;color:#8f8577;font-weight:700;text-transform:uppercase}
+.promptbox__head .btn{padding:8px 14px;font-size:12.5px;border-color:#4a4034;background:transparent;color:#e7dccb}
+.promptbox__head .btn:hover{border-color:#e7dccb}
+.promptbox pre{margin:0;padding:18px 16px 20px;font-size:12.5px;line-height:1.85;color:#e2d7c6;white-space:pre-wrap;word-break:keep-all;font-family:ui-monospace,SFMono-Regular,Menlo,"D2Coding",monospace;max-height:420px;overflow:auto}
+.promptbox__foot{padding:0 16px 16px;font-size:11.5px;color:#8f8577;line-height:1.65}
+.demo__result{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.demo__result li{font-size:12.5px;border:1px solid #3a3128;border-radius:7px;padding:7px 11px;color:#c9bead;background:#1c1813}
+.demo__result b{color:#f4ece0;font-weight:700;margin-right:6px}
+
+/* ---------- inside ---------- */
+.inside__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);gap:clamp(24px,4vw,56px);margin-top:36px;align-items:start}
+@media(max-width:900px){.inside__grid{grid-template-columns:1fr}}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tile{background:var(--card);border:1px solid var(--line-2);border-radius:14px;padding:18px 16px;box-shadow:var(--shadow-soft)}
+.tile b{display:block;font-size:13.5px;letter-spacing:-.02em}
+.tile span{display:block;font-size:11.5px;color:var(--muted);margin-top:3px}
+.tile em{display:block;font-style:normal;font-size:1.5rem;font-weight:800;letter-spacing:-.04em;margin-top:10px;font-variant-numeric:tabular-nums}
+.tile em i{font-style:normal;font-size:.5em;color:var(--muted);font-weight:600;margin-left:3px}
+.tree{background:var(--night);border-radius:16px;padding:20px 20px 22px;color:#ddd2c1;overflow:auto}
+.tree__title{font-size:11px;letter-spacing:.12em;color:#8f8577;font-weight:700;text-transform:uppercase;margin-bottom:12px}
+.tree pre{margin:0;font-size:12.5px;line-height:1.95;white-space:pre;font-family:ui-monospace,SFMono-Regular,Menlo,"D2Coding",monospace}
+.tree .d{color:#f4ece0;font-weight:700}
+.tree .f{color:#b7ab99}
+.tree .n{color:#e0a184}
+.tree__note{font-size:11.5px;color:#8f8577;margin-top:14px;line-height:1.7}
+.delivery{display:grid;gap:10px;margin-top:18px}
+.delivery li{display:flex;gap:10px;font-size:13.5px;color:var(--ink-2);line-height:1.7}
+.delivery li b{flex:none;width:66px;color:var(--muted);font-size:12px;letter-spacing:.04em;font-weight:700;padding-top:2px}
+
+/* ---------- pricing ---------- */
+.pricing{background:linear-gradient(180deg,var(--paper),var(--paper-2));border-top:1px solid var(--line)}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,1.8vw,20px);margin-top:36px;align-items:stretch}
+@media(max-width:900px){.plans{grid-template-columns:1fr;gap:12px}}
+.plan{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px 24px;display:flex;flex-direction:column;box-shadow:var(--shadow-soft)}
+.plan--pick{background:var(--night);border-color:var(--night);color:var(--night-text);box-shadow:0 30px 70px -44px rgba(0,0,0,.7)}
+.plan__flag{position:absolute;top:-11px;left:24px;background:var(--accent);color:#fff8f3;font-size:10.5px;font-weight:800;letter-spacing:.06em;padding:4px 10px;border-radius:999px}
+.plan__name{font-size:12px;letter-spacing:.14em;font-weight:800;color:var(--muted)}
+.plan--pick .plan__name{color:#c2b6a4}
+.plan__price{margin-top:10px;font-size:clamp(1.6rem,3vw,2.1rem);font-weight:800;letter-spacing:-.045em;font-variant-numeric:tabular-nums;line-height:1.1}
+.plan__price small{font-size:.42em;font-weight:600;letter-spacing:0;color:var(--muted);margin-left:5px}
+.plan--pick .plan__price small{color:#a99f8f}
+.plan__for{font-size:12.5px;color:var(--muted);margin-top:6px}
+.plan--pick .plan__for{color:#a99f8f}
+.plan ul{margin-top:20px;padding-top:18px;border-top:1px solid var(--line-2);display:grid;gap:9px;flex:1}
+.plan--pick ul{border-color:#332c24}
+.plan li{font-size:13.5px;color:var(--ink-2);line-height:1.6;padding-left:18px;position:relative}
+.plan--pick li{color:#d9cfbe}
+.plan li::before{content:"";position:absolute;left:0;top:.55em;width:7px;height:7px;border-radius:2px;background:var(--accent-soft);border:1px solid #e2b8a6}
+.plan--pick li::before{background:rgba(200,69,29,.35);border-color:#8a462b}
+.plan li.is-plus::before{background:var(--blue-soft);border-color:#b9cdec}
+.plan--pick li.is-plus::before{background:rgba(31,92,187,.4);border-color:#3d5f96}
+.plan .btn{margin-top:20px}
+.plan__note{font-size:11px;color:var(--muted);margin-top:10px;line-height:1.6}
+.plan--pick .plan__note{color:#8f8577}
+.bundle{
+  margin-top:16px;border:1px dashed #cdbfa9;border-radius:var(--radius);background:rgba(255,253,249,.6);
+  padding:22px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;
+}
+.bundle__t b{display:block;font-size:15.5px;letter-spacing:-.02em}
+.bundle__t span{display:block;font-size:12.5px;color:var(--muted);margin-top:3px}
+.bundle__r{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.bundle__r s{font-size:12.5px;color:var(--muted)}
+.bundle__r em{font-style:normal;font-size:1.4rem;font-weight:800;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.b2b{margin-top:16px;background:var(--night);color:var(--night-text);border-radius:var(--radius);padding:clamp(24px,3vw,34px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
+@media(max-width:760px){.b2b{grid-template-columns:1fr}}
+.b2b h3{font-size:1.15rem;letter-spacing:-.03em}
+.b2b p{font-size:13.5px;color:var(--night-muted);margin-top:8px;line-height:1.8}
+.b2b p b{color:#e6dccb;font-weight:700}
+.b2b__actions{display:flex;gap:8px;flex-wrap:wrap}
+
+/* ---------- instructor ---------- */
+.inst__grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,4.5vw,64px);margin-top:36px;align-items:start}
+@media(max-width:880px){.inst__grid{grid-template-columns:1fr}}
+.inst h3{font-size:clamp(1.3rem,2.4vw,1.8rem);letter-spacing:-.04em;margin-top:12px}
+.inst__copy{font-size:14.5px;color:var(--ink-2);line-height:1.95;margin-top:16px}
+.inst__copy b{color:var(--ink);font-weight:700}
+.inst__quote{margin-top:22px;padding:18px 20px;border-left:2px solid var(--accent);background:rgba(255,253,249,.7);border-radius:0 12px 12px 0}
+.inst__quote p{font-size:14.5px;font-weight:700;letter-spacing:-.02em;line-height:1.7}
+.inst__quote span{display:block;font-size:12px;color:var(--muted);margin-top:6px;line-height:1.7}
+.career{border-top:1px solid var(--ink)}
+.career li{display:grid;grid-template-columns:64px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line-2);align-items:start}
+.career .tag{font-size:10px;font-weight:800;letter-spacing:.06em;color:var(--muted);padding-top:4px;text-transform:uppercase}
+.career .tag.now{color:var(--accent)}
+.career b{font-size:14px;font-weight:700;letter-spacing:-.02em;display:block;line-height:1.55}
+.career span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.65}
+.inst__link{display:inline-flex;margin-top:20px;font-size:13px;font-weight:700;text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:2px}
+.inst__link:hover{color:var(--accent);border-color:var(--accent)}
+
+/* ---------- faq ---------- */
+.faq{max-width:860px;margin-top:32px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{
+  list-style:none;cursor:pointer;padding:18px 40px 18px 0;position:relative;
+  font-size:15px;font-weight:700;letter-spacing:-.02em;line-height:1.6;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);
+  font-size:18px;font-weight:400;color:var(--muted);transition:transform .2s;
+}
+.faq details[open] summary::after{content:"−"}
+.faq details p{padding:0 40px 20px 0;font-size:14px;color:var(--ink-2);line-height:1.85}
+.faq details p b{color:var(--ink);font-weight:700}
+
+/* ---------- contact ---------- */
+.contact{background:var(--paper-2);border-top:1px solid var(--line)}
+.contact__grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);margin-top:34px;align-items:start}
+@media(max-width:900px){.contact__grid{grid-template-columns:1fr}}
+.contact__direct{display:grid;gap:12px;margin-top:22px}
+.contact__row{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--card);border:1px solid var(--line-2);border-radius:12px;padding:14px 16px}
+.contact__row div span{display:block;font-size:11px;letter-spacing:.08em;color:var(--muted);font-weight:700;text-transform:uppercase}
+.contact__row div b{display:block;font-size:14px;margin-top:2px;letter-spacing:-.01em;word-break:break-all}
+.form{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(22px,3vw,30px);box-shadow:var(--shadow-soft)}
+.form__row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:560px){.form__row{grid-template-columns:1fr}}
+.field{display:grid;gap:6px;margin-bottom:14px}
+.field label{font-size:11.5px;font-weight:700;letter-spacing:.06em;color:var(--muted);text-transform:uppercase}
+.field input,.field select,.field textarea{
+  width:100%;border:1px solid var(--line);background:var(--paper);border-radius:9px;
+  padding:11px 13px;font:inherit;font-size:14px;color:var(--ink);appearance:none;
+}
+.field select{background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px,5px 5px;background-repeat:no-repeat}
+.field textarea{min-height:96px;resize:vertical;line-height:1.7}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--accent);outline-offset:1px;background:#fff}
+.form__note{font-size:11.5px;color:var(--muted);line-height:1.7;margin-top:10px}
+.form__status{font-size:12.5px;color:var(--green);margin-top:10px;font-weight:600}
+
+/* ---------- footer ---------- */
+footer{background:var(--night);color:#c9bead;padding:clamp(36px,5vw,56px) 0 40px;font-size:13px}
+.foot__top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;padding-bottom:26px;border-bottom:1px solid #2e2821}
+.foot__brand b{display:block;color:#f4ece0;font-size:15px;letter-spacing:-.02em}
+.foot__brand span{display:block;font-size:11.5px;letter-spacing:.1em;color:#8f8577;margin-top:4px;text-transform:uppercase}
+.foot__links{display:flex;gap:18px;flex-wrap:wrap}
+.foot__links a{text-decoration:none;color:#c9bead}
+.foot__links a:hover{color:#fff}
+.foot__biz{display:grid;gap:4px;margin-top:22px;font-size:12px;color:#8f8577;line-height:1.8}
+.foot__biz b{color:#b7ab99;font-weight:600}
+.foot__notice{margin-top:20px;padding-top:18px;border-top:1px solid #2e2821}
+.foot__notice summary{cursor:pointer;font-size:12px;color:#b7ab99;font-weight:600;list-style:none;display:flex;align-items:center;gap:8px}
+.foot__notice summary::-webkit-details-marker{display:none}
+.foot__notice summary::after{content:"+";color:#8f8577}
+.foot__notice[open] summary::after{content:"−"}
+.foot__table{margin-top:14px;border:1px solid #2e2821;border-radius:10px;overflow:hidden}
+.foot__table dl{display:grid;grid-template-columns:120px 1fr;margin:0;font-size:11.5px}
+.foot__table dt{margin:0;padding:8px 12px;background:#1c1813;color:#8f8577;border-bottom:1px solid #2e2821}
+.foot__table dd{margin:0;padding:8px 12px;color:#c9bead;border-bottom:1px solid #2e2821;line-height:1.65}
+.foot__table dl > :nth-last-child(-n+2){border-bottom:0}
+.foot__copy{margin-top:22px;font-size:11px;color:#6f665a;display:flex;flex-wrap:wrap;gap:6px 16px}
+
+/* ---------- mobile sticky bar ---------- */
+.mbar{
+  position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;
+  background:rgba(20,17,13,.94);backdrop-filter:blur(10px);color:var(--night-text);
+  padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+  border-top:1px solid #332c24;align-items:center;justify-content:space-between;gap:12px;
+  transform:translateY(110%);transition:transform .3s ease;
+}
+.mbar.is-on{transform:none}
+.mbar__t{font-size:11px;color:#a99f8f;line-height:1.4}
+.mbar__t b{display:block;font-size:14.5px;color:#f4ece0;letter-spacing:-.02em;margin-bottom:1px}
+.mbar .btn{padding:11px 18px;font-size:13.5px;flex:none}
+@media(max-width:900px){.mbar{display:flex}body{padding-bottom:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* ---------- 접근성· noscript ---------- */
+.nojs{
+  background:var(--accent-soft);border-bottom:1px solid #e6c4b3;color:#5c2410;
+  font-size:14px;line-height:1.7;padding:12px var(--pad);
+}
+.nojs b{color:#43190a}
+.nojs a{color:#43190a;text-decoration:underline;text-underline-offset:3px}
+.nojs ul{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:6px}
+
+/* ---------- 강사 사진 ---------- */
+.inst__photo{margin:0 0 18px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--card);box-shadow:var(--shadow-soft)}
+.inst__photo img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+.inst__photo figcaption{font-size:12px;color:var(--ink-2);letter-spacing:-.01em;padding:10px 14px;border-top:1px solid var(--line-2);line-height:1.6}
+.inst__photo figcaption b{color:var(--ink);font-weight:700}
+
+/* ---------- reveal ---------- */
+.js .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none}}
+
+/* ---------- dialog ---------- */
+dialog.pv{
+  width:min(720px,calc(100vw - 32px));max-height:calc(100vh - 48px);padding:0;border:0;
+  border-radius:18px;background:var(--card);color:var(--ink);box-shadow:0 40px 100px -40px rgba(0,0,0,.6);
+}
+dialog.pv::backdrop{background:rgba(18,15,11,.55);backdrop-filter:blur(3px)}
+.pv__head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:22px 24px 16px;border-bottom:1px solid var(--line-2)}
+.pv__head .eyebrow{font-size:10.5px}
+.pv__head h3{font-size:1.15rem;margin-top:8px;letter-spacing:-.03em}
+.pv__x{border:1px solid var(--line);background:none;width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:16px;line-height:1;flex:none;color:var(--ink-2)}
+.pv__x:hover{background:var(--paper-2)}
+.pv__body{padding:20px 24px;overflow:auto;max-height:calc(100vh - 260px)}
+.pv__body p{font-size:13.5px;color:var(--ink-2);line-height:1.85;margin-bottom:12px}
+.pv__body h4{font-size:13.5px;margin:18px 0 8px;letter-spacing:-.02em}
+.pv__body ol{list-style:decimal;padding-left:20px;font-size:13.5px;color:var(--ink-2);line-height:1.8}
+.pv__body ol li{margin-bottom:6px}
+.pv__pair{display:grid;gap:8px;margin:12px 0}
+.pv__pair div{display:grid;grid-template-columns:64px 1fr;gap:10px;font-size:13px;background:var(--paper);border-radius:8px;padding:10px 12px;line-height:1.65}
+.pv__pair span{font-size:10.5px;letter-spacing:.06em;color:var(--muted);font-weight:700;padding-top:2px}
+.pv__pair b{font-weight:600}
+.pv__prompt{background:var(--night);color:#e2d7c6;border-radius:10px;padding:14px 16px;font-size:12.5px;line-height:1.8;white-space:pre-wrap;font-family:ui-monospace,Menlo,monospace}
+.pv__foot{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;padding:16px 24px 22px;border-top:1px solid var(--line-2)}
+.pv__foot span{font-size:11.5px;color:var(--muted)}
+.pv__foot div{display:flex;gap:8px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<noscript>
+  <div class="nojs" role="note">
+    <b>자바스크립트가 꺼져 있어 일부 내용이 보이지 않습니다.</b>
+    이 페이지의 키트 탭 전환·프롬프트 복사·미리보기는 자바스크립트로 동작합니다. 지금은 <b>KIT 01 데이터 정리실</b>만 표시되고, KIT 02·03의 상세 구성과 가격 버튼은 크몽 상품 페이지에서 그대로 확인하실 수 있습니다.
+    <ul>
+      <li><a href="https://kmong.com/gig/885899" target="_blank" rel="noopener">KIT 01 데이터 정리실</a></li>
+      <li><a href="https://kmong.com/gig/885902" target="_blank" rel="noopener">KIT 02 가게의 숫자</a></li>
+      <li><a href="https://kmong.com/gig/885904" target="_blank" rel="noopener">KIT 03 나의 첫 홈페이지</a></li>
+    </ul>
+  </div>
+</noscript>
+
+<!--
+  ============================================================
+  2026-12-01 배포본 (GitHub Pages: https://dbgurtkdd-eng.github.io/ai-kit/)
+  1) 크몽 상품 3종 심사 제출 완료 → 키트 카드의 .js-buy 는 크몽 상품 URL 로 연결
+     KIT 01 https://kmong.com/gig/885899 · KIT 02 https://kmong.com/gig/885902 · KIT 03 https://kmong.com/gig/885904
+     (심사 중에는 페이지가 열리지 않을 수 있어 버튼 문구에 '심사 중' 표기)
+  2) 가격 섹션 버튼은 #kits 로 연결(키트별 크몽 링크를 고르도록)
+  3) 접근성: --muted 대비 상향(#6b6157), noscript 안내·크몽 직링크, og:image(og-image.png)
+  4) 강사 섹션에 실제 강의 사진(assets/kit-hyuksang-1120.jpg) 추가 — 크몽 상품 이미지에는 넣지 않음
+  5) 사업자등록을 하게 되면 푸터의 '판매 형태' 문단을 사업자 정보로 교체
+  6) 판매가 쌓인 뒤 DELUXE 배지를 "추천 구성"에서 실제 비중 문구로 조정
+  ============================================================
+-->
+
+<header class="nav">
+  <div class="wrap nav__in">
+    <a class="brand" href="#top">
+      <span class="brand__mark" aria-hidden="true"><i></i></span>
+      <span class="brand__tx"><b>AI WORKROOM</b><span>by 유혁상 · 원데이 실습 키트</span></span>
+    </a>
+    <nav class="nav__links" aria-label="주요 메뉴">
+      <a href="#kits">키트 3종</a>
+      <a href="#demo">실습 미리보기</a>
+      <a href="#inside">구성</a>
+      <a href="#pricing">가격</a>
+      <a href="#faq">자주 묻는 질문</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="btn btn--accent btn--sm" href="#pricing">가격 보기</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div>
+        <p class="eyebrow">One-day AI kit · 업종별 실습 패키지</p>
+        <h1>듣고 끝나는 강의 대신,<br><em>손에 남는 실습 파일.</em></h1>
+        <p class="hero__lead">
+          누적 3,000명을 가르친 강사가, 강의장에서 쓰는 교재·데이터·프롬프트를 업종별로 다시 묶었습니다.
+          코딩 없이, 오늘 안에 결과물 하나가 남습니다.
+          비개발자·아티스트·대기업 임원, 세 눈높이를 모두 가르쳐 온 강사가 만들었습니다.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--accent" href="#kits">3종 비교하기 <span class="btn__arrow" aria-hidden="true">→</span></a>
+          <button class="btn btn--ghost js-preview" type="button" data-kit="0">무료 미리보기 · 1장</button>
+        </div>
+        <ul class="hero__chips">
+          <li>누적 수강 <b>3,000명+</b> · 출강 <b>6개사+</b></li>
+          <li>포스코 그룹 전 지점 임원 <b>5개월 AX 교육</b></li>
+          <li>직장인 · 소상공인 · 프리랜서 <b>3종</b></li>
+          <li><b>19,000원</b>부터</li>
+        </ul>
+      </div>
+
+      <div class="pack" aria-hidden="true">
+        <span class="pack__glow"></span>
+        <div class="pack__stack">
+          <div class="pack__card">
+            <span class="pack__no">01</span>
+            <span class="pack__t">인터랙티브 웹교재<span>표를 직접 만지고, 버튼으로 프롬프트 복사</span></span>
+            <span class="pack__n"><b>6장</b>오프라인</span>
+          </div>
+          <div class="pack__card">
+            <span class="pack__no">02</span>
+            <span class="pack__t">실습용 더미 데이터<span>날짜 7종 · 지점명 14종 · 중복 2 · 음수 2</span></span>
+            <span class="pack__n"><b>3종</b>CSV</span>
+          </div>
+          <div class="pack__card">
+            <span class="pack__no">03</span>
+            <span class="pack__t">NotebookLM용 PDF<span>내 자료로만 답하게 만드는 실습</span></span>
+            <span class="pack__n"><b>3종</b>6쪽</span>
+          </div>
+          <div class="pack__card">
+            <span class="pack__no">04</span>
+            <span class="pack__t">복붙 프롬프트<span>전처리 · 보고서 · 응대 · 제작</span></span>
+            <span class="pack__n"><b>26개</b>md·txt</span>
+          </div>
+        </div>
+        <span class="pack__tag"><i>STANDARD</i>19,000원</span>
+        <p class="pack__foot">키트마다 구성과 프롬프트 수가 다릅니다</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STATS ================= -->
+  <section class="stats" aria-label="강의 기록">
+    <div class="wrap stats__grid">
+      <div class="stat"><b>700<span class="u">h+</span></b><span>누적 강의 시간</span></div>
+      <div class="stat"><b>3,000<span class="u">+</span></b><span>누적 수강 인원</span></div>
+      <div class="stat"><b>6<span class="u">개사+</span></b><span>출강 기업</span></div>
+      <div class="stat"><b>10,000<span class="u">+</span></b><span>축제 누적 관람객</span></div>
+    </div>
+  </section>
+
+  <!-- ================= WHY ================= -->
+  <section class="sec" id="why">
+    <div class="wrap">
+      <div class="sec__head reveal">
+        <div>
+          <p class="eyebrow">Why a kit</p>
+          <h2>강의는 그날 끝나지만,<br>파일은 남습니다</h2>
+        </div>
+        <p>사흘 뒤에 같은 표를 다시 받으면, 강의에서 배운 그 순서를 기억하지 못합니다. 그래서 교재를 팔지 않고, 강의장에서 쓰던 파일을 그대로 묶었습니다.</p>
+      </div>
+
+      <div class="why__grid">
+        <article class="why__card reveal">
+          <p class="why__no">01</p>
+          <h3>강의장에서 막힌 지점을 미리 지웠습니다</h3>
+          <p>AI가 매번 다른 표를 내는 이유는 요청이 매번 다르기 때문입니다. 규칙 여섯 줄을 파일에 박아 두면, 같은 표에 같은 결과가 나옵니다. 그 여섯 줄이 프롬프트 1번입니다.</p>
+        </article>
+        <article class="why__card reveal">
+          <p class="why__no">02</p>
+          <h3>읽는 교재가 아니라 만지는 교재입니다</h3>
+          <p>표를 직접 흔들어 보고, 버튼으로 프롬프트를 복사하고, 브라우저에서 바로 결과를 확인합니다. PDF만으로는 안 되는 부분을 웹교재가 맡습니다.</p>
+        </article>
+        <article class="why__card reveal">
+          <p class="why__no">03</p>
+          <h3>업종이 다르면 데이터도 다릅니다</h3>
+          <p>직장인의 매출 취합본과 가게 사장님의 POS, 프리랜서의 작업 이력은 표의 생김새부터 다릅니다. 같은 교재를 돌려 쓰지 않고, 세 키트의 데이터와 결과물을 각각 만들었습니다.</p>
+        </article>
+      </div>
+
+      <div class="why__foot reveal">
+        <p><b>강의 대체가 아닙니다.</b> 혼자 앉아 30분 안에 하나를 끝내도록 만든 자습 키트입니다.</p>
+        <p>스마트폰·PC 브라우저에서 열립니다 · 설치 없음</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KITS ================= -->
+  <section class="sec kits" id="kits">
+    <div class="wrap">
+      <div class="sec__head reveal">
+        <div>
+          <p class="eyebrow">Kits · 3종</p>
+          <h2>내 자리에 맞는<br>키트 하나</h2>
+        </div>
+        <p>셋 다 같은 뼈대(정확히 요청하는 법 → 실습 → 검증)로 되어 있습니다. 다른 것은 데이터와 결과물입니다. 지금 내 책상 위에 있는 파일이 어느 쪽인지로 고르세요.</p>
+      </div>
+
+      <p class="kits__notice reveal" style="margin:22px 0 0;padding:13px 16px;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;background:var(--card);font-size:13.5px;line-height:1.7;color:var(--ink-2)">
+        <b style="color:var(--ink)">크몽 심사 제출 완료 (2026-12-01)</b> — 승인까지 영업일 기준 7일이 걸립니다. 승인 전에는 상품 페이지가 열리지 않을 수 있고, 승인되면 아래 버튼이 그대로 크몽 상품으로 연결됩니다.
+      </p>
+
+      <div class="tabs" role="tablist" aria-label="키트 선택">
+        <button class="tab" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="true" tabindex="0"><b>01</b>데이터 정리실</button>
+        <button class="tab" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1"><b>02</b>가게의 숫자</button>
+        <button class="tab" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" tabindex="-1"><b>03</b>나의 첫 홈페이지</button>
+      </div>
+
+      <!-- KIT 01 -->
+      <div class="kitpanel is-active" id="panel-1" role="tabpanel" aria-labelledby="tab-1">
+        <div class="kitpanel__in">
+          <div class="kitpanel__main">
+            <p class="kit__tag"><i></i>KIT 01 · 직장인 · 기획·영업지원·총무</p>
+            <h3>데이터 정리실</h3>
+            <p class="kit__one">지저분한 표를 정리해 그 표로 <b>보고서 1장</b>을 뽑는 키트입니다. 24행짜리 취합본은 첫 회 20~30분, 같은 규칙으로 두 번째부터 줄어듭니다. 포스코 그룹 전 지점 임원 5개월 AX 전환 교육을 진행한 강사가 비개발자용으로 다시 썼습니다.</p>
+            <div class="kit__cols">
+              <div>
+                <h4>이런 분께</h4>
+                <ul>
+                  <li>지점·담당자별 엑셀을 매달 합치는 분</li>
+                  <li>AI로 정리했는데 결과가 매번 달라서 결국 손으로 고치는 분</li>
+                  <li>표는 정리했는데 보고서 첫 문단에서 막히는 분</li>
+                </ul>
+              </div>
+              <div>
+                <h4>들어 있는 것</h4>
+                <ul>
+                  <li>웹교재 6장 — 표를 직접 만지며 배웁니다</li>
+                  <li>실습 데이터 3종 — 매출 24행 · 설문 40행 · 진행로그 30행</li>
+                  <li>NotebookLM PDF 3종 — 보고서 품질 기준 · 회의록 표준 · 전처리 규칙서</li>
+                  <li>프롬프트 26개 — 전처리 12 · 보고서 8 · 회의록 6</li>
+                </ul>
+              </div>
+            </div>
+            <div class="kit__result">
+              <span>남는 것 · 정리된 표 1개</span>
+              <span>확인필요 시트</span>
+              <span>보고서 1장</span>
+            </div>
+          </div>
+          <div class="kitpanel__side">
+            <p class="side__h">구성 요약</p>
+            <ul class="side__list">
+              <li>인터랙티브 웹교재 <b>6장</b></li>
+              <li>실습용 더미 데이터 <b>3종 · 94행</b></li>
+              <li>NotebookLM PDF <b>3종 · 6쪽</b></li>
+              <li>복붙 프롬프트 <b>26개</b></li>
+              <li>완성 예시 <b>3쪽</b></li>
+            </ul>
+            <div class="side__price">
+              <p class="from">STANDARD</p>
+              <p class="amt">19,000<small>원부터</small></p>
+              <div class="side__actions">
+                <a class="btn btn--accent btn--wide js-buy" href="https://kmong.com/gig/885899" target="_blank" rel="noopener">크몽에서 보기 (심사 중) <span class="btn__arrow" aria-hidden="true">↗</span></a>
+                <button class="btn btn--ghost btn--wide js-preview" type="button" data-kit="1">미리보기 1장</button>
+              </div>
+              <p class="side__note">3단 구성 · 결제 후 즉시 다운로드<br>개인 및 같은 팀 5인까지 사용</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- KIT 02 -->
+      <div class="kitpanel" id="panel-2" role="tabpanel" aria-labelledby="tab-2" hidden>
+        <div class="kitpanel__in">
+          <div class="kitpanel__main">
+            <p class="kit__tag"><i></i>KIT 02 · 소상공인 · 카페·베이커리·뷰티·온라인 스토어</p>
+            <h3>가게의 숫자</h3>
+            <p class="kit__one">POS 매출과 리뷰를, 손님이 읽는 문장과 대표가 보는 <b>한 장</b>으로 바꿉니다. "이번 달 어땠어요?"에 세 줄로 답할 수 있게 됩니다.</p>
+            <div class="kit__cols">
+              <div>
+                <h4>이런 분께</h4>
+                <ul>
+                  <li>매출은 보는데 무엇을 해야 할지 모르겠는 대표</li>
+                  <li>리뷰 답글·공지문 쓸 시간이 없는 1인 운영 매장</li>
+                  <li>직원에게 "뭐가 잘 팔렸어?" 물으면 대답이 매번 다른 매장</li>
+                </ul>
+              </div>
+              <div>
+                <h4>들어 있는 것</h4>
+                <ul>
+                  <li>웹교재 5장 — 4주 매출로 직접 따라 하기</li>
+                  <li>실습 데이터 3종 — POS 카페 60행 · 뷰티 48행 · 리뷰 36행</li>
+                  <li>NotebookLM PDF 3종 — 월간 리포트 기준 · 응대 문구 24 · 가격표 정리</li>
+                  <li>프롬프트 24개 — 매출분석 10 · 응대 8 · 콘텐츠 6</li>
+                </ul>
+              </div>
+            </div>
+            <div class="kit__result">
+              <span>남는 것 · 매출 3줄 요약</span>
+              <span>요일·시간대 표</span>
+              <span>리뷰 답글 3개</span>
+            </div>
+          </div>
+          <div class="kitpanel__side">
+            <p class="side__h">구성 요약</p>
+            <ul class="side__list">
+              <li>인터랙티브 웹교재 <b>5장</b></li>
+              <li>실습용 더미 데이터 <b>3종 · 144행</b></li>
+              <li>NotebookLM PDF <b>3종 · 7쪽</b></li>
+              <li>복붙 프롬프트 <b>24개</b></li>
+              <li>완성 예시 <b>4쪽</b></li>
+            </ul>
+            <div class="side__price">
+              <p class="from">STANDARD</p>
+              <p class="amt">19,000<small>원부터</small></p>
+              <div class="side__actions">
+                <a class="btn btn--accent btn--wide js-buy" href="https://kmong.com/gig/885902" target="_blank" rel="noopener">크몽에서 보기 (심사 중) <span class="btn__arrow" aria-hidden="true">↗</span></a>
+                <button class="btn btn--ghost btn--wide js-preview" type="button" data-kit="2">미리보기 1장</button>
+              </div>
+              <p class="side__note">3단 구성 · 결제 후 즉시 다운로드<br>DELUXE는 온라인 스토어 데이터 + 업종 변형 6개</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- KIT 03 -->
+      <div class="kitpanel" id="panel-3" role="tabpanel" aria-labelledby="tab-3" hidden>
+        <div class="kitpanel__in">
+          <div class="kitpanel__main">
+            <p class="kit__tag"><i></i>KIT 03 · 프리랜서·아티스트 · 배우·작가·디자이너</p>
+            <h3>나의 첫 홈페이지</h3>
+            <p class="kit__one">인스타 링크 하나로 끝내던 소개를, <b>내 주소의 한 페이지</b>로 옮깁니다. 코딩을 배우는 상품이 아니라, 문장을 고치는 상품입니다. 배우·각본가 출신이 쓴 소개 문장 프롬프트로 만듭니다.</p>
+            <div class="kit__cols">
+              <div>
+                <h4>이런 분께</h4>
+                <ul>
+                  <li>작업 소개 링크로 인스타만 보내고 있는 분</li>
+                  <li>작업이 늘 때마다 프로필 PDF를 다시 만드는 분</li>
+                  <li>홈페이지 견적이 부담스러워 미뤄 둔 분</li>
+                </ul>
+              </div>
+              <div>
+                <h4>들어 있는 것</h4>
+                <ul>
+                  <li>웹교재 5장 — 열고 고치는 과정을 화면으로</li>
+                  <li>반응형 템플릿 3종 — 원페이지 프로필 · 포트폴리오 그리드 · 작업 대시보드</li>
+                  <li>NotebookLM PDF 3종 — 작업 소개서 · 피드백 정리 · 견적·인보이스</li>
+                  <li>프롬프트 22개 — 홈페이지 6 · 포트폴리오 글 8 · 제안·견적 8</li>
+                </ul>
+              </div>
+            </div>
+            <div class="kit__result">
+              <span>남는 것 · 내 주소의 한 페이지</span>
+              <span>작업 소개 3문단</span>
+              <span>견적서 양식</span>
+            </div>
+          </div>
+          <div class="kitpanel__side">
+            <p class="side__h">구성 요약</p>
+            <ul class="side__list">
+              <li>인터랙티브 웹교재 <b>5장</b></li>
+              <li>HTML 템플릿 <b>3종 · 반응형</b></li>
+              <li>NotebookLM PDF <b>3종 · 6쪽</b></li>
+              <li>복붙 프롬프트 <b>22개</b></li>
+              <li>완성 예시 <b>3쪽</b></li>
+            </ul>
+            <div class="side__price">
+              <p class="from">STANDARD</p>
+              <p class="amt">19,000<small>원부터</small></p>
+              <div class="side__actions">
+                <a class="btn btn--accent btn--wide js-buy" href="https://kmong.com/gig/885904" target="_blank" rel="noopener">크몽에서 보기 (심사 중) <span class="btn__arrow" aria-hidden="true">↗</span></a>
+                <button class="btn btn--ghost btn--wide js-preview" type="button" data-kit="3">미리보기 1장</button>
+              </div>
+              <p class="side__note">3단 구성 · 결제 후 즉시 다운로드<br>PREMIUM은 배포·도메인까지 1:1</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= COMPARE ================= -->
+  <section class="sec" id="compare">
+    <div class="wrap">
+      <div class="sec__head reveal">
+        <div>
+          <p class="eyebrow">Compare</p>
+          <h2>세 키트,<br>무엇이 다른가</h2>
+        </div>
+        <p>가격과 뼈대는 같습니다. 데이터와 결과물이 다릅니다. 같은 항목으로 나란히 놓고 보세요.</p>
+      </div>
+
+      <div class="tablewrap reveal" role="region" aria-label="키트 3종 비교표" tabindex="0">
+        <table class="cmp">
+          <thead>
+            <tr>
+              <th scope="col">구분</th>
+              <th scope="col">01 데이터 정리실</th>
+              <th scope="col">02 가게의 숫자</th>
+              <th scope="col">03 나의 첫 홈페이지</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">대상</th><td>기획·영업지원·총무·팀장</td><td>카페·베이커리·뷰티·온라인 스토어 대표</td><td>프리랜서·배우·작가·디자이너</td></tr>
+            <tr><th scope="row">실습 데이터</th><td>매출 24행 · 설문 40행 · 진행로그 30행</td><td>POS 카페 60행 · 뷰티 48행 · 리뷰 36행</td><td>작업 이력 20행 + HTML 템플릿 3종</td></tr>
+            <tr><th scope="row">NotebookLM PDF</th><td>보고서 품질 기준 · 회의록 표준 · 전처리 규칙서</td><td>월간 리포트 기준 · 응대 문구 24 · 가격표 정리</td><td>작업 소개서 · 피드백 정리 · 견적·인보이스</td></tr>
+            <tr><th scope="row">프롬프트</th><td><b>26개</b></td><td><b>24개</b></td><td><b>22개</b></td></tr>
+            <tr><th scope="row">30분 코스</th><td>표 정리 → 보고서 1장</td><td>POS 내려받기 → 매출 3줄 → 리뷰 답글</td><td>한 줄 소개 → 템플릿 열고 고치기</td></tr>
+            <tr><th scope="row">남는 결과물</th><td>정리 시트 + 확인필요 시트 + 요약표 + 보고서</td><td>매출 3줄 요약 + 요일·시간대 표 + 답글 3개</td><td>폰에서 열리는 내 페이지 + 작업 소개</td></tr>
+            <tr><th scope="row">필요한 도구</th><td>Codex·ChatGPT·Claude 중 하나 + NotebookLM</td><td>동일 (POS CSV 내려받기)</td><td>에이전트 1개 + 무료 호스팅(선택)</td></tr>
+            <tr><th scope="row">가격</th><td class="pricecell">19,000원부터</td><td class="pricecell">19,000원부터</td><td class="pricecell">19,000원부터</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cmp-cards">
+        <article class="cmpc">
+          <div class="cmpc__head"><span>01</span><b>데이터 정리실</b></div>
+          <dl>
+            <dt>대상</dt><dd>기획·영업지원·총무·팀장</dd>
+            <dt>실습 데이터</dt><dd>매출 24행 · 설문 40행 · 진행로그 30행</dd>
+            <dt>PDF 3종</dt><dd>보고서 품질 기준 · 회의록 표준 · 전처리 규칙서</dd>
+            <dt>프롬프트</dt><dd><b>26개</b> (전처리 12 · 보고서 8 · 회의록 6)</dd>
+            <dt>남는 결과물</dt><dd>정리 시트 + 확인필요 시트 + 요약표 + 보고서 1장</dd>
+            <dt>30분 코스</dt><dd>표 정리 → 보고서 1장</dd>
+            <dt>가격</dt><dd><b>19,000원</b>부터</dd>
+          </dl>
+        </article>
+        <article class="cmpc">
+          <div class="cmpc__head"><span>02</span><b>가게의 숫자</b></div>
+          <dl>
+            <dt>대상</dt><dd>카페·베이커리·뷰티·온라인 스토어 대표</dd>
+            <dt>실습 데이터</dt><dd>POS 카페 60행 · 뷰티 48행 · 리뷰 36행</dd>
+            <dt>PDF 3종</dt><dd>월간 리포트 기준 · 응대 문구 24 · 가격표 정리</dd>
+            <dt>프롬프트</dt><dd><b>24개</b> (매출분석 10 · 응대 8 · 콘텐츠 6)</dd>
+            <dt>남는 결과물</dt><dd>매출 3줄 요약 + 요일·시간대 표 + 리뷰 답글 3개</dd>
+            <dt>30분 코스</dt><dd>POS 내려받기 → 매출 3줄 → 리뷰 답글</dd>
+            <dt>가격</dt><dd><b>19,000원</b>부터</dd>
+          </dl>
+        </article>
+        <article class="cmpc">
+          <div class="cmpc__head"><span>03</span><b>나의 첫 홈페이지</b></div>
+          <dl>
+            <dt>대상</dt><dd>프리랜서·배우·작가·디자이너</dd>
+            <dt>실습 데이터</dt><dd>작업 이력 20행 + HTML 템플릿 3종</dd>
+            <dt>PDF 3종</dt><dd>작업 소개서 · 피드백 정리 · 견적·인보이스</dd>
+            <dt>프롬프트</dt><dd><b>22개</b> (홈페이지 6 · 포트폴리오 글 8 · 제안·견적 8)</dd>
+            <dt>남는 결과물</dt><dd>폰에서 열리는 내 페이지 + 작업 소개 3문단</dd>
+            <dt>30분 코스</dt><dd>한 줄 소개 → 템플릿 열고 고치기</dd>
+            <dt>가격</dt><dd><b>19,000원</b>부터</dd>
+          </dl>
+        </article>
+      </div>
+
+      <p class="table-note">모든 키트에 공통으로 들어가는 것: 1장(왜 정확히 요청해야 하는가) · 2장(역할·맥락·형식·조건) · 검증 체크리스트.</p>
+    </div>
+  </section>
+
+  <!-- ================= DEMO ================= -->
+  <section class="sec demo" id="demo">
+    <div class="wrap">
+      <div class="sec__head reveal">
+        <div>
+          <p class="eyebrow">Preview · 3장</p>
+          <h2>이 표 하나로<br>키트의 수준을 보세요</h2>
+        </div>
+        <p>교재 3장에 들어 있는 24행짜리 매출 취합본입니다. 날짜 표기 일곱 가지, 지점 이름 열네 가지, 같은 매출이 두 번, 마이너스 금액 두 줄. 손으로 고치면 반나절인 표입니다.</p>
+      </div>
+
+      <div class="demo__grid">
+        <div class="reveal">
+          <div class="panel">
+            <div class="panel__bar">
+              <p class="panel__file"><i>CSV</i> 매출취합_11월_final_최종.csv <span>24행 · 8열</span></p>
+              <p class="panel__meta">마지막 수정 · 김철수</p>
+            </div>
+
+            <div class="dtoggles" role="group" aria-label="정리 전후 보기">
+              <button class="dtoggle" type="button" aria-pressed="true" data-state="dirty">정리 전</button>
+              <button class="dtoggle" type="button" aria-pressed="false" data-state="clean">정리 후</button>
+            </div>
+
+            <div class="dtablewrap demo__state is-active" id="state-dirty">
+              <table class="dt">
+                <thead><tr><th>날짜</th><th>지점</th><th>카테고리</th><th>상품명</th><th>수량</th><th>매출액</th><th>결제수단</th><th>비고</th></tr></thead>
+                <tbody>
+                  <tr><td>2026-11-01</td><td>강남점</td><td>음료</td><td>아메리카노</td><td>12</td><td class="bad">54,000원</td><td>카드</td><td></td></tr>
+                  <tr><td class="bad">26.11.2</td><td class="bad">강남 지점</td><td>음료</td><td>카페라떼</td><td>8</td><td>48000</td><td>카드</td><td>오전 마감분</td></tr>
+                  <tr><td class="bad">2026년 11월 4일</td><td class="bad">강남점(임시)</td><td>음료</td><td>아메리카노</td><td class="bad">3개</td><td class="bad">약 15만원</td><td>카드</td><td>확인필요</td></tr>
+                  <tr><td class="bad">2026.11.05</td><td class="bad">서초</td><td>디저트</td><td>치즈케이크</td><td class="bad">(빈칸)</td><td>120000</td><td>제로페이</td><td>김철수(퇴사)</td></tr>
+                  <tr><td class="bad">11.09</td><td>판교</td><td>디저트</td><td>티라미수</td><td class="bad">-2</td><td class="bad">-35000</td><td>카드</td><td>환불건인지 체크??</td></tr>
+                  <tr><td>2026-11-11</td><td>홍대점</td><td>음료</td><td>아메리카노</td><td>31</td><td class="bad">139,500원</td><td>카드</td><td></td></tr>
+                  <tr><td>2026-11-11</td><td class="bad">홍대</td><td>음료</td><td>아메리카노</td><td>31</td><td>139500</td><td>카드</td><td><span class="dup">중복?</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="dtablewrap demo__state" id="state-clean">
+              <table class="dt">
+                <thead><tr><th>날짜</th><th>지점</th><th>카테고리</th><th>상품명</th><th>수량</th><th>매출액</th><th>결제수단</th><th>비고</th></tr></thead>
+                <tbody>
+                  <tr><td class="ok">2026-11-01</td><td>강남점</td><td>음료</td><td>아메리카노</td><td>12</td><td>54000</td><td>카드</td><td></td></tr>
+                  <tr><td class="ok">2026-11-02</td><td class="ok">강남점</td><td>음료</td><td>카페라떼</td><td>8</td><td>48000</td><td>카드</td><td>오전 마감분</td></tr>
+                  <tr><td class="ok">2026-11-04</td><td class="ok">강남점</td><td>음료</td><td>아메리카노</td><td>3</td><td>150000</td><td>카드</td><td><span class="dup">금액 반올림</span></td></tr>
+                  <tr><td class="ok">2026-11-05</td><td class="ok">서초점</td><td>디저트</td><td>치즈케이크</td><td>미상</td><td>120000</td><td>제로페이</td><td><span class="dup">수량 확인</span></td></tr>
+                  <tr><td class="ok">2026-11-09</td><td class="ok">판교점</td><td>디저트</td><td>티라미수</td><td>-2</td><td>-35000</td><td>카드</td><td><span class="dup">확인필요 시트</span></td></tr>
+                  <tr><td class="ok">2026-11-11</td><td class="ok">홍대점</td><td>음료</td><td>아메리카노</td><td>31</td><td>139500</td><td>카드</td><td></td></tr>
+                  <tr><td class="ok">2026-11-11</td><td class="ok">홍대점</td><td>음료</td><td>아메리카노</td><td>31</td><td>139500</td><td>카드</td><td><span class="dup">확인필요 시트</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="panel__foot">
+              <span class="pill">24행 · 8열</span>
+              <span class="pill">날짜 표기 7종</span>
+              <span class="pill">지점 이름 14종(실제 4곳)</span>
+              <span class="pill pill--hot">중복 2건</span>
+              <span class="pill pill--hot">음수 2건</span>
+              <span class="pill">빈칸 3곳(날짜 2·수량 1)</span>
+            </div>
+          </div>
+          <p class="demo__hint">붉게 표시한 칸은 원본에서 비어 있거나 형식이 어긋난 칸입니다. 표는 24행 중 7행만 보여 줍니다(열 8개 전부). ‘정리 후’는 아래 프롬프트를 그대로 넣었을 때 나오는 형식입니다.</p>
+        </div>
+
+        <div class="promptbox reveal">
+          <div class="promptbox__head">
+            <p>Prompt 01 · 전처리</p>
+            <button class="btn btn--ghost btn--sm js-copy" type="button" data-copy="prompt-1">복사</button>
+          </div>
+          <pre id="prompt-1">첨부한 매출 CSV를 정리한다.
+
+1. 날짜는 YYYY-MM-DD로 통일한다. 비어 있거나 읽을 수 없는 값은 '미상'으로 둔다.
+2. 금액은 숫자만 남긴다. '약 15만원'은 150000, '-'와 'N/A'는 빈칸으로 둔다.
+3. 지점 이름은 강남점·서초점·판교점·홍대점 네 가지로 통일한다.
+4. 중복 행과 음수 금액 행은 지우지 말고 '확인필요' 시트로 따로 옮긴다.
+5. 지점·카테고리별 매출 합계를 요약표로 함께 출력한다.
+6. 고친 칸마다 어떤 규칙을 적용했는지 목록으로 남긴다.</pre>
+          <div class="promptbox__foot">이 여섯 줄이 전부입니다. 역할·맥락·형식·조건이 들어 있으면, 같은 파일에 같은 결과가 나옵니다.</div>
+        </div>
+      </div>
+
+      <ul class="demo__result reveal">
+        <li><b>정리 시트</b>20행 · 날짜 통일 · 금액 숫자만</li>
+        <li><b>확인필요 시트</b>중복 2행 · 음수 2행</li>
+        <li><b>요약표</b>지점 4곳 × 카테고리</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= INSIDE ================= -->
+  <section class="sec" id="inside">
+    <div class="wrap">
+      <div class="sec__head reveal">
+        <div>
+          <p class="eyebrow">What's inside</p>
+          <h2>한 상자에<br>들어 있는 것</h2>
+        </div>
+        <p>번호가 붙은 폴더로 정리해 압축 하나로 보냅니다. 어디서부터 열어야 할지 헤매지 않도록 00번 안내문을 맨 앞에 두었습니다.</p>
+      </div>
+
+      <div class="inside__grid">
+        <div class="reveal">
+          <div class="tiles">
+            <div class="tile"><b>인터랙티브 웹교재</b><span>브라우저에서 바로 · 설치 없음</span><em>6<i>장</i></em></div>
+            <div class="tile"><b>실습용 더미 데이터</b><span>UTF-8 BOM · 엑셀에서 한글 안 깨짐</span><em>94<i>행</i></em></div>
+            <div class="tile"><b>NotebookLM용 PDF</b><span>내 자료 안에서만 답하게</span><em>3<i>종</i></em></div>
+            <div class="tile"><b>복붙 프롬프트</b><span>md 설명 + txt 복붙용</span><em>26<i>개</i></em></div>
+          </div>
+          <div class="tree">
+            <p class="tree__title">[KIT-01] 데이터 정리실 v1.0</p>
+            <pre><span class="d">00_먼저읽기.pdf</span>            <span class="n">4쪽 · 30분 코스</span>
+<span class="d">01_웹교재/</span>
+  <span class="f">index.html</span>               <span class="n">6장 · 오프라인 동작</span>
+<span class="d">02_데이터/</span>
+  <span class="f">dirty_sales_24x8.csv</span>     <span class="n">24행</span>
+  <span class="f">dirty_survey_40.csv</span>      <span class="n">40행</span>
+  <span class="f">dirty_project_30.csv</span>     <span class="n">30행</span>
+  <span class="f">clean_template.xlsx</span>      <span class="n">3시트</span>
+<span class="d">03_NotebookLM/</span>
+  <span class="f">01_보고서_품질기준.pdf</span>
+  <span class="f">02_회의록_표준.pdf</span>
+  <span class="f">03_전처리_규칙서.pdf</span>
+<span class="d">04_프롬프트/</span>
+  <span class="f">01_전처리.md  (12)</span>
+  <span class="f">02_보고서.md  (8)</span>
+  <span class="f">03_회의록.md  (6)</span>
+  <span class="f">all_prompts.txt</span>
+<span class="d">05_예시/</span>                  <span class="n">정리 전/후 · 보고서 1장</span>
+<span class="d">LICENSE.txt</span></pre>
+            <p class="tree__note">KIT 02·03은 폴더 번호만 같고 내용이 다릅니다. KIT 03은 <code>02_템플릿/</code>에 HTML 3종(profile·portfolio·dashboard)이, KIT 02는 <code>02_데이터/</code>에 POS·리뷰 CSV가 들어갑니다. DELUXE에는 <code>06_DELUXE/</code>가 더해집니다.</p>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <p class="side__h">받는 방식</p>
+          <ul class="delivery">
+            <li><b>결제</b><span>크몽에서 결제합니다(개인 판매자). 이 페이지는 소개용이고 결제를 받지 않습니다.</span></li>
+            <li><b>전달</b><span>결제 직후 ZIP 다운로드. 같은 링크로 다시 받을 수 있습니다.</span></li>
+            <li><b>업데이트</b><span>1년간 무료. 도구 화면이 바뀌면 2주 안에 패치합니다.</span></li>
+            <li><b>질문</b><span>DELUXE 이상은 이메일 질문 3회(영업일 3일 내 회신).</span></li>
+            <li><b>범위</b><span>개인 및 같은 팀 5인까지. 기업 전체 배포는 별도 라이선스.</span></li>
+          </ul>
+          <div class="panel" style="margin-top:22px;background:var(--card);border-color:var(--line-2)">
+            <div class="panel__bar" style="background:var(--paper-2);border-color:var(--line-2)">
+              <p class="panel__file" style="color:var(--ink-2)"><i>HTML</i> 01_웹교재 <span>미리보기</span></p>
+            </div>
+            <div style="padding:16px 16px 18px">
+              <p style="font-size:12.5px;color:var(--muted);line-height:1.75">웹교재는 이렇게 생겼습니다. 목차에서 장을 고르고, 표를 직접 만지고, 프롬프트를 복사합니다. 폰에서는 세로로 한 단씩 읽힙니다.</p>
+              <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:12px">
+                <span class="pill" style="border-color:var(--line);color:var(--ink-2)">1장 우유 한 팩</span>
+                <span class="pill" style="border-color:var(--line);color:var(--ink-2)">2장 4요소</span>
+                <span class="pill" style="border-color:var(--line);color:var(--ink-2)">3장 표 정리</span>
+                <span class="pill" style="border-color:var(--line);color:var(--ink-2)">4장 보고서</span>
+                <span class="pill" style="border-color:var(--line);color:var(--ink-2)">5장 NotebookLM</span>
+                <span class="pill" style="border-color:var(--line);color:var(--ink-2)">6장 검증</span>
+              </div>
+              <button class="btn btn--ghost btn--sm js-preview" type="button" data-kit="1" style="margin-top:14px">1장 열어 보기</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= INSTRUCTOR ================= -->
+  <section class="sec inst" id="instructor">
+    <div class="wrap">
+      <div class="sec__head reveal">
+        <div>
+          <p class="eyebrow">Instructor</p>
+          <h2>만든 사람</h2>
+        </div>
+        <p>기업 임원 1:1 튜터링부터 80~100명 실습 강의까지. 어려운 기술을 어려운 채로 전달하지 않는 습관은 무대에서 왔습니다.</p>
+      </div>
+
+      <div class="inst__grid">
+        <div class="reveal">
+          <figure class="inst__photo">
+            <img src="assets/kit-hyuksang-1120.jpg" width="1120" height="1120" alt="유혁상 강사가 삼성전자 스마트시티 2캠퍼스 입구에서 촬영한 상반신 사진" loading="lazy" decoding="async">
+            <figcaption><b>2026.5 삼성전자 MX 사업부 스마트시티 2캠퍼스</b> 워크숍에서 기술 튜터를 맡았습니다.</figcaption>
+          </figure>
+          <p class="about__name" style="font-size:12px;letter-spacing:.12em;color:var(--accent);font-weight:800;text-transform:uppercase">강사 · 유혁상</p>
+          <h3>비개발자·아티스트·임원의 눈높이를<br>모두 아는 강사</h3>
+          <p class="inst__copy">
+            서울예술대학 연기전공 전문학사 출신으로, 2021년 EBS 〈한글용사 아이야〉 '개벽' 역(6년차)과 〈딩동댕 유치원〉(현 〈딩동댕 딩동댕〉)에 출연 중인 방송인입니다. 서울시 K-전통예술 콘서트 〈토끼와 거북〉은 각본을 쓰고 직접 무대에 섰습니다.
+            <b>서울예대 연기 전공 · 배우·각본가 출신</b>이라, 비개발자와 임원의 눈높이를 한 문장으로 맞추는 것이 이 키트의 문장 방식입니다.
+          </p>
+          <p class="inst__copy">
+            <b>2026년 현재도 강의장에 있습니다.</b> 5월 삼성전자 MX 사업부 스마트시티 2캠퍼스 워크숍에서 <b>기술 튜터</b>를 맡았고,
+            7월에는 <b>삼성금융연수원</b>에서 삼성물산·삼성화재·삼성생명 <b>부서장 AI 세미나</b>를 진행했습니다.
+            8월부터는 <b>포스코 그룹</b> 서울 포스코센터·포항·광양·송도 <b>전 지점 임원</b>을 대상으로 <b>5개월 AX 전환 교육</b>을 진행하고 있습니다.
+            누적 <b>700시간</b>, 수강 <b>3,000명</b>, 출강 기업 <b>6개사</b>입니다.
+          </p>
+          <p class="inst__copy">
+            예술창작집단 <b>신사임당</b>은 <b>부대표 5년차</b>입니다. 초기 2년은 개그·뮤지컬 공연을 기획하고 출연했고,
+            최근 3년은 〈술~술 풀리는 AI 축제〉를 <b>3회</b> 개최하며 AI로 제작한 뮤지컬 〈하루 이야기〉·〈긴급속보! 로봇 방전사건〉·〈100년의 우체국〉을 무대에 올렸습니다.
+          </p>
+          <blockquote class="inst__quote">
+            <p>“관객이 이해하지 못하면 그 공연은 실패다.”</p>
+            <span>무대에서 배운 기준입니다. 이 키트의 문장이 쉬운 것도 같은 이유입니다.</span>
+          </blockquote>
+          <a class="inst__link" href="https://ai-hyuksang.netlify.app/" target="_blank" rel="noopener">이력과 강의 프로그램 보기 <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <ul class="career reveal">
+          <li><span class="tag now">NOW</span><div><b>포스코 그룹 임원 AX 전환 교육</b><span>2026.8~ · 서울 포스코센터·포항·광양·송도 전 지점 · 5개월 · #codex</span></div></li>
+          <li><span class="tag now">NOW</span><div><b>S사 AX부문 메인 강사</b><span>임직원 대상 AI 교육 진행</span></div></li>
+          <li><span class="tag">2026.7</span><div><b>삼성금융연수원 부서장 AI 세미나</b><span>삼성물산 · 삼성화재 · 삼성생명</span></div></li>
+          <li><span class="tag">2026.5</span><div><b>삼성전자 MX 사업부 워크숍 기술 튜터</b><span>스마트시티 2캠퍼스 · 모두의연구소 초대 · Gemini · NotebookLM · Codex</span></div></li>
+          <li><span class="tag">5년차</span><div><b>예술창작집단 신사임당 부대표</b><span>초기 2년 개그·뮤지컬 공연 기획·출연 / 최근 3년 AI 축제 · @art_sinsaimdang</span></div></li>
+          <li><span class="tag">2024–26</span><div><b>〈술~술 풀리는 AI 축제〉 총감독</b><span>3회 개최 · 서울시·시립노원청소년미래진로센터 협업 · AI 활용 뮤지컬 제작</span></div></li>
+          <li><span class="tag">교육</span><div><b>안산문화재단 · 안산 예술의전당 AI 디지털 스마트 공연 제작 지도</b><span>AI 기술과 문화예술을 결합한 공연 제작·시연</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PRICING ================= -->
+  <section class="sec pricing" id="pricing">
+    <div class="wrap">
+      <div class="sec__head reveal">
+        <div>
+          <p class="eyebrow">Pricing</p>
+          <h2>세 키트, 같은 가격.<br>깊이만 고르세요</h2>
+        </div>
+        <p>STANDARD만으로도 실습은 끝까지 됩니다. DELUXE는 내 업종에 맞게 바꿔 쓰는 사람, PREMIUM은 시간을 사는 사람을 위한 구성입니다.</p>
+      </div>
+
+      <div class="plans">
+        <article class="plan reveal">
+          <p class="plan__name">STANDARD</p>
+          <p class="plan__price">19,000<small>원</small></p>
+          <p class="plan__for">일단 써 보고 싶은 사람</p>
+          <ul>
+            <li>인터랙티브 웹교재 전체</li>
+            <li>실습용 더미 데이터 3종</li>
+            <li>NotebookLM용 PDF 3종</li>
+            <li>복붙 프롬프트 전체</li>
+            <li>완성 예시(정리 전/후 · 결과물)</li>
+          </ul>
+          <a class="btn btn--ghost btn--wide js-buy" href="#kits">키트 고르고 크몽에서 구매</a>
+          <p class="plan__note">결제 후 즉시 다운로드</p>
+        </article>
+
+        <article class="plan plan--pick reveal">
+          <span class="plan__flag">추천 구성</span>
+          <p class="plan__name">DELUXE</p>
+          <p class="plan__price">39,000<small>원</small></p>
+          <p class="plan__for">내 업무에 바로 붙여야 하는 사람</p>
+          <ul>
+            <li>STANDARD 전체</li>
+            <li class="is-plus">업종·분야 변형 세트</li>
+            <li class="is-plus">인쇄용 워크북 PDF</li>
+            <li class="is-plus">1년 업데이트 알림</li>
+            <li class="is-plus">이메일 질문 3회</li>
+          </ul>
+          <a class="btn btn--accent btn--wide js-buy" href="#kits">키트 고르고 크몽에서 구매</a>
+          <p class="plan__note">영업일 3일 내 회신 · 재다운로드 링크</p>
+        </article>
+
+        <article class="plan reveal">
+          <p class="plan__name">PREMIUM</p>
+          <p class="plan__price">99,000<small>원</small></p>
+          <p class="plan__for">시간을 돈으로 사는 사람</p>
+          <ul>
+            <li>DELUXE 전체</li>
+            <li class="is-plus">60분 1:1 화상 세팅</li>
+            <li class="is-plus">내 실제 파일로 적용</li>
+            <li class="is-plus">결과물 1건 피드백</li>
+            <li class="is-plus">배포·도메인 안내</li>
+          </ul>
+          <a class="btn btn--ghost btn--wide js-buy" href="#kits">키트 고르고 크몽에서 구매</a>
+          <p class="plan__note">예약제 · 주 2건 한정</p>
+        </article>
+      </div>
+
+      <div class="bundle reveal">
+        <div class="bundle__t">
+          <b>올인원 패스 — 3종 묶음</b>
+          <span>직장인·가게·프리랜서를 한 번에. STANDARD 3종, 개별 구매 57,000원</span>
+        </div>
+        <div class="bundle__r">
+          <s>57,000원</s>
+          <em>49,000원</em>
+          <a class="btn btn--line btn--sm js-buy" href="#contact">문의하기</a>
+        </div>
+      </div>
+
+      <div class="b2b reveal">
+        <div>
+          <h3>기업·기관은 라이선스로</h3>
+          <p><b>30인 300,000원 / 100인 800,000원</b> (제안가) — 3종 DELUXE + 사내 배포 허용 + 인쇄용 워크북 + 화상 Q&amp;A 30분. 출강 워크숍은 별도 견적으로 함께 설계합니다.</p>
+        </div>
+        <div class="b2b__actions">
+          <a class="btn btn--night btn--sm js-buy" href="#contact">라이선스 문의</a>
+          <a class="btn btn--line btn--sm" href="#faq" style="border-color:#3a3128;color:#d9cfbe">자세히</a>
+        </div>
+      </div>
+      <div class="buy-notice reveal" style="margin-top:18px;background:#fffdf9;border:1px solid var(--line);border-radius:14px;padding:16px 18px">
+        <p style="font-size:13.5px;color:var(--ink-soft);line-height:1.75;margin:0">
+          <b style="color:var(--ink)">디지털 콘텐츠 안내</b> — 구매는 <b>크몽</b>에서만 진행합니다(개인 판매자 · 이 페이지는 소개용이며 결제를 받지 않습니다).
+          결제·청약철회·환불은 크몽의 정책과 절차를 따릅니다. 다운로드를 시작하면 청약철회가 제한되고, 다운로드 전에는 취소할 수 있습니다.
+          <b>무료 미리보기 1장</b>을 먼저 열어 보시고 판단해 주세요(구매 전 시용).
+        </p>
+        <p style="font-size:12.5px;color:var(--muted);margin:8px 0 0">표시가는 부가세 포함가입니다. 기업·기관 구매는 크몽 세금계산서 발행 절차로 안내드립니다. 기업 라이선스 금액은 제안 시작가이며 규모에 따라 조정됩니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="sec" id="faq">
+    <div class="wrap">
+      <div class="sec__head reveal">
+        <div>
+          <p class="eyebrow">FAQ</p>
+          <h2>사기 전에<br>확인할 것</h2>
+        </div>
+        <p>아래에 없는 질문은 메일로 주세요. 영업일 기준 1일 안에 답합니다.</p>
+      </div>
+
+      <div class="faq reveal">
+        <details open>
+          <summary>코딩을 몰라도 되나요?</summary>
+          <p>네. 세 키트 모두 코드를 쓰지 않습니다. 03번 홈페이지 키트는 <b>완성된 HTML 템플릿의 글자와 색만 바꾸는</b> 방식이고, 바꾸는 방법을 화면 순서대로 적어 두었습니다.</p>
+        </details>
+        <details>
+          <summary>어떤 AI를 써야 하나요? 무료로도 되나요?</summary>
+          <p>ChatGPT·Claude·Gemini·Codex 중 이미 쓰고 있는 것 하나면 됩니다. <b>무료 ChatGPT 웹에 CSV를 첨부해도 같은 결과가 나옵니다.</b> Codex·Claude Code는 파일을 직접 읽고 저장해 손이 적게 가지만, 유료 플랜이 필요한 경우가 있습니다. NotebookLM은 구글 계정으로 무료입니다. <b>화면은 도구마다 다르지만 프롬프트의 규칙은 같습니다.</b></p>
+        </details>
+        <details>
+          <summary>강의를 대신하나요?</summary>
+          <p>아닙니다. <b>혼자 앉아 결과물 하나를 끝내는 자습 키트</b>입니다. 강의에서 다루는 5장을 30분 코스로 압축했고, 막히는 지점마다 확인 문구를 넣었습니다. 피드백이 필요하면 PREMIUM(60분 1:1)을 고르세요.</p>
+        </details>
+        <details>
+          <summary>파일은 어떻게 받나요?</summary>
+          <p>결제 직후 ZIP 파일로 내려받습니다. 같은 링크로 다시 받을 수 있어 기기를 바꿔도 됩니다. 웹교재는 인터넷 없이 열립니다.</p>
+        </details>
+        <details>
+          <summary>환불이 되나요?</summary>
+          <p>디지털 콘텐츠라 <b>다운로드 전에는 문의 후 취소</b>할 수 있고, 다운로드 후에는 청약철회가 제한됩니다. 파일이 열리지 않거나 잘못 보내진 경우에는 새 파일로 다시 보내 드립니다.</p>
+        </details>
+        <details>
+          <summary>회사 자료를 넣어도 되나요?</summary>
+          <p>연습은 들어 있는 <b>가상 데이터</b>로 먼저 하세요. 실제 자료를 쓸 때는 상호·직원 이름·계좌 같은 항목을 지우고 쓰는 것을 권합니다. 사내 배포는 기업 라이선스가 필요합니다.</p>
+        </details>
+        <details>
+          <summary>여러 명이 함께 써도 되나요?</summary>
+          <p>개인 1인과 <b>같은 팀 5인까지</b> 사용할 수 있습니다. 회사 전체·부서 배포, 교육 자료로의 재구성은 라이선스가 필요합니다.</p>
+        </details>
+        <details>
+          <summary>기업 라이선스는 무엇이 다른가요?</summary>
+          <p><b>30인 300,000원 / 100인 800,000원</b>(제안가)입니다. 3종 DELUXE 전체 + <b>사내 배포 허용</b> + 인쇄용 워크북 + 화상 Q&amp;A 30분이 포함됩니다. 100인 라이선스는 부서별 실습 가이드와 관리자용 결과 점검표가 더해집니다. 출강 워크숍은 별도 견적으로 함께 설계합니다. 결제·증빙은 크몽 절차로 안내드립니다.</p>
+        </details>
+        <details>
+          <summary>업데이트는 어떻게 되나요?</summary>
+          <p>수정 파일은 <b>전 구매자에게 1년간</b> 제공합니다(같은 링크). 도구 화면이 바뀌면 2주 안에 프롬프트와 교재를 고쳐 올립니다. <b>변경 알림 메일은 DELUXE 이상</b>에게 보냅니다.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="sec contact" id="contact">
+    <div class="wrap">
+      <div class="sec__head reveal">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>어떤 키트가 맞을지<br>모르겠다면</h2>
+        </div>
+        <p>지금 하는 일을 한 줄로 적어 주세요. 세 키트 중 어느 것이 맞는지, 또는 키트로는 안 되는 일인지까지 답합니다.</p>
+      </div>
+
+      <div class="contact__grid">
+        <div class="reveal">
+          <div class="contact__direct">
+            <div class="contact__row">
+              <div><span>Email</span><b>dbgurtkd@nate.com</b></div>
+              <button class="btn btn--line btn--sm js-copy" type="button" data-copy="mail-text">복사</button>
+            </div>
+            <div class="contact__row">
+              <div><span>Instagram</span><b>@hyuk_sang_</b></div>
+              <a class="btn btn--line btn--sm" href="https://instagram.com/hyuk_sang_" target="_blank" rel="noopener">열기</a>
+            </div>
+            <div class="contact__row">
+              <div><span>기업·기관</span><b>라이선스 · 출강 문의</b></div>
+              <a class="btn btn--line btn--sm" href="https://ai-hyuksang.netlify.app/" target="_blank" rel="noopener">소개</a>
+            </div>
+          </div>
+          <p style="font-size:12px;color:var(--muted);margin-top:16px;line-height:1.75">
+            영업일 기준 1일 내 회신. 출강 일정이 있는 날에는 하루 늦을 수 있습니다.
+          </p>
+          <p id="mail-text" class="sr-only">dbgurtkd@nate.com</p>
+        </div>
+
+        <form class="form reveal" id="inq" novalidate>
+          <div class="form__row">
+            <div class="field">
+              <label for="f-name">이름</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" placeholder="홍길동">
+            </div>
+            <div class="field">
+              <label for="f-mail">이메일 <span style="color:var(--accent)">(필수)</span></label>
+              <input id="f-mail" name="email" type="email" autocomplete="email" placeholder="name@example.com" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-kit">관심 상품</label>
+            <select id="f-kit" name="kit">
+              <option>01 데이터 정리실 (직장인)</option>
+              <option>02 가게의 숫자 (소상공인)</option>
+              <option>03 나의 첫 홈페이지 (프리랜서)</option>
+              <option>올인원 패스 (3종 묶음)</option>
+              <option>기업·기관 라이선스 / 출강</option>
+              <option>아직 모르겠음 — 추천 부탁</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-msg">지금 하는 일 / 궁금한 점</label>
+            <textarea id="f-msg" name="message" placeholder="예) 매달 지점 4곳 매출을 엑셀로 합치는데 3시간 걸립니다."></textarea>
+          </div>
+          <div class="field" style="display:grid;grid-template-columns:20px 1fr;gap:8px;align-items:start;margin-bottom:4px">
+            <input id="f-agree" type="checkbox" required style="width:17px;height:17px;margin-top:3px;accent-color:var(--accent)">
+            <label for="f-agree" style="font-size:12.5px;color:var(--ink2);line-height:1.65;font-weight:500">문의 답변을 위해 이름·이메일·문의 내용을 수집합니다. 목적 외에는 쓰지 않고 1년 뒤 삭제합니다. (필수)</label>
+          </div>
+          <button class="btn btn--accent btn--wide" type="submit">메일로 문의 보내기</button>
+          <p class="form__note">버튼을 누르면 메일 앱이 열리고 내용이 채워집니다. 보내기 전에 한 번 더 확인하세요. 메일 앱이 없는 기기에서는 아무 일도 일어나지 않으니, 그때는 위 이메일 주소로 직접 보내 주세요.</p>
+          <p class="form__status" id="inq-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot__top">
+      <div class="foot__brand">
+        <b>유혁상 · AI CREATOR</b>
+        <span>AI WORKROOM · 원데이 실습 키트</span>
+      </div>
+      <div class="foot__links">
+        <a href="#kits">키트 3종</a>
+        <a href="#pricing">가격</a>
+        <a href="#faq">자주 묻는 질문</a>
+        <a href="https://ai-hyuksang.netlify.app/" target="_blank" rel="noopener">강사 이력</a>
+      </div>
+    </div>
+
+    <div class="foot__biz">
+      <p><b>판매 형태</b> 크몽을 통한 개인 판매자(유혁상) · 이 페이지는 상품 소개용이며 자체 결제를 받지 않습니다.</p>
+      <p><b>판매자</b> 유혁상 · <b>연락처</b> dbgurtkd@nate.com · <b>인스타그램</b> @hyuk_sang_</p>
+      <p><b>결제·청약철회·환불·분쟁 처리</b> 크몽의 정책과 절차를 따릅니다. 사업자등록·통신판매업 신고 없이 크몽 플랫폼을 통해 판매합니다.</p>
+    </div>
+
+    <details class="foot__notice">
+      <summary>상품 정보 고시 · 저작권 · 이용 조건</summary>
+      <div class="foot__table">
+        <dl>
+          <dt>상품명</dt><dd>원데이 AI 실습 키트 (KIT 01 데이터 정리실 / 02 가게의 숫자 / 03 나의 첫 홈페이지)</dd>
+          <dt>제공자</dt><dd>유혁상 (크몽 개인 판매자)</dd>
+          <dt>제공 방식</dt><dd>결제 후 즉시 다운로드(ZIP). 재다운로드 링크 제공</dd>
+          <dt>이용 조건</dt><dd>개인 1인 및 소속 팀 5인까지. 기업 전체 배포는 별도 라이선스</dd>
+          <dt>청약철회</dt><dd>디지털 콘텐츠로 다운로드 개시 후 청약철회가 제한됩니다. 다운로드 전에는 크몽 절차로 취소할 수 있습니다. 무료 미리보기 1장을 시용으로 제공합니다.</dd>
+          <dt>교환·환불</dt><dd>파일 손상·오전송 시 재발송. 그 외 기준은 크몽의 환불 정책과 절차를 따릅니다.</dd>
+          <dt>저작권</dt><dd>본 상품의 저작권은 유혁상에게 있습니다. 재판매·재배포·2차 상품 제작은 불가합니다.</dd>
+          <dt>상업적 이용</dt><dd>구매한 개인·팀의 업무에 사용할 수 있습니다. 교육·강의 자료로의 재구성 및 배포는 불가합니다.</dd>
+          <dt>폰트</dt><dd>본문 Pretendard (SIL Open Font License 1.1, 상업적 사용 가능)</dd>
+          <dt>가격</dt><dd>표시가 기준, 부가세 포함</dd>
+        </dl>
+      </div>
+    </details>
+
+    <div class="foot__copy">
+      <span>© 2026 유혁상. All rights reserved.</span>
+      <span>구매는 크몽에서 진행됩니다 · 문의 dbgurtkd@nate.com</span>
+    </div>
+  </div>
+</footer>
+
+<!-- 모바일 하단 바 -->
+<div class="mbar" id="mbar">
+  <div class="mbar__t"><b>원데이 AI 실습 키트</b>19,000원부터 · 3종</div>
+  <a class="btn btn--accent" href="#pricing">가격 보기</a>
+</div>
+
+<!-- 미리보기 다이얼로그 -->
+<dialog class="pv" id="pv" aria-labelledby="pv-title">
+  <div class="pv__head">
+    <div>
+      <p class="eyebrow" id="pv-eyebrow">Preview · 1장</p>
+      <h3 id="pv-title">왜 AI에게 ‘정확히’ 요청해야 하는가</h3>
+    </div>
+    <button class="pv__x" type="button" id="pv-close" aria-label="닫기">✕</button>
+  </div>
+  <div class="pv__body" id="pv-body"></div>
+  <div class="pv__foot">
+    <span>1장 전체는 키트에 들어 있습니다.</span>
+    <div>
+      <button class="btn btn--line btn--sm" type="button" id="pv-close-2">닫기</button>
+      <a class="btn btn--accent btn--sm js-buy" href="#pricing">가격 보기</a>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- 탭 ---------- */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var panels = Array.prototype.slice.call(document.querySelectorAll('.kitpanel'));
+
+  function selectTab(idx, focus) {
+    tabs.forEach(function (t, i) {
+      var on = i === idx;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      panels[i].classList.toggle('is-active', on);
+      if (on) { panels[i].removeAttribute('hidden'); } else { panels[i].setAttribute('hidden', ''); }
+      if (on && focus) { t.focus(); }
+    });
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { selectTab(i); });
+    t.addEventListener('keydown', function (e) {
+      var next = null;
+      if (e.key === 'ArrowRight') next = (i + 1) % tabs.length;
+      if (e.key === 'ArrowLeft') next = (i - 1 + tabs.length) % tabs.length;
+      if (e.key === 'Home') next = 0;
+      if (e.key === 'End') next = tabs.length - 1;
+      if (next !== null) { e.preventDefault(); selectTab(next, true); }
+    });
+  });
+
+  /* ---------- 정리 전/후 ---------- */
+  var toggles = Array.prototype.slice.call(document.querySelectorAll('.dtoggle'));
+  var states = document.querySelectorAll('.demo__state');
+  toggles.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var st = btn.getAttribute('data-state');
+      toggles.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      document.getElementById('state-dirty').classList.toggle('is-active', st === 'dirty');
+      document.getElementById('state-clean').classList.toggle('is-active', st === 'clean');
+      states.forEach(function (s) { s.classList.toggle('is-active', s.id === 'state-' + st); });
+    });
+  });
+
+  /* ---------- 복사 ---------- */
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function (resolve, reject) {
+      try {
+        var ta = document.createElement('textarea');
+        ta.value = text; ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed'; ta.style.top = '-1000px';
+        document.body.appendChild(ta); ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        resolve();
+      } catch (err) { reject(err); }
+    });
+  }
+  Array.prototype.slice.call(document.querySelectorAll('.js-copy')).forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var el = document.getElementById(btn.getAttribute('data-copy'));
+      if (!el) return;
+      var label = btn.textContent;
+      copyText(el.textContent.trim()).then(function () {
+        btn.textContent = '복사됨';
+        setTimeout(function () { btn.textContent = label; }, 1600);
+      }).catch(function () {
+        btn.textContent = '직접 선택해 주세요';
+        setTimeout(function () { btn.textContent = label; }, 2000);
+      });
+    });
+  });
+
+  /* ---------- 스크롤 리빌 ---------- */
+  var items = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) {
+    items.forEach(function (el) { el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
+    items.forEach(function (el) { io.observe(el); });
+  }
+  /* 스크롤을 건너뛰어 화면 위로 지나간 요소는 즉시 보이게 (앵커 이동·복원 대비) */
+  function revealPassed() {
+    Array.prototype.forEach.call(document.querySelectorAll('.reveal:not(.in)'), function (el) {
+      if (el.getBoundingClientRect().bottom < 80) { el.classList.add('in'); }
+    });
+  }
+  window.addEventListener('scroll', revealPassed, { passive: true });
+  window.addEventListener('hashchange', function () { setTimeout(revealPassed, 80); });
+  setTimeout(revealPassed, 400);
+
+  /* ---------- 모바일 하단 바 ---------- */
+  var bar = document.getElementById('mbar');
+  var lastY = 0;
+  function onScroll() {
+    var y = window.pageYOffset || document.documentElement.scrollTop;
+    var contactTop = document.getElementById('contact').getBoundingClientRect().top;
+    bar.classList.toggle('is-on', y > 560 && contactTop > window.innerHeight * 0.6);
+    lastY = y;
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ---------- 미리보기 ---------- */
+  var pv = document.getElementById('pv');
+  var pvBody = document.getElementById('pv-body');
+  var pvTitle = document.getElementById('pv-title');
+  var pvEyebrow = document.getElementById('pv-eyebrow');
+
+  var previews = {
+    0: {
+      eyebrow: 'Preview · 공통 1장',
+      title: '왜 AI에게 ‘정확히’ 요청해야 하는가',
+      html: '<p>우유를 사러 갑니다. “큰 우유 사다 줘”라고 하면 900ml를 사 올 수도, 1.8L를 사 올 수도 있습니다. 사람은 눈치로 맞추지만 AI는 눈치가 없습니다. <b>빠진 조건은 자기 기준으로 채웁니다.</b></p>'
+        + '<p>그래서 표를 정리해 달라고 하면 매번 다른 표가 나옵니다. 요청이 매번 다르기 때문입니다.</p>'
+        + '<h4>모호한 요청 → 정확한 요청</h4>'
+        + '<div class="pv__pair"><div><span>모호</span><b>“회의록 요약해 줘”</b></div><div><span>정확</span><b>“참석자 다섯 명이 읽을 회의록을 정리한다. 결정사항 세 개와 담당자·기한을 표로 만든다.”</b></div></div>'
+        + '<h4>네 가지만 붙이면 됩니다</h4>'
+        + '<ol><li><b>역할</b> — 어떤 사람으로 답할지</li><li><b>맥락</b> — 무엇을 위해, 누가 읽을지</li><li><b>형식</b> — 표·문단·글자 수</li><li><b>조건</b> — 하지 말아야 할 것, 추측 금지</li></ol>'
+        + '<h4>그대로 써 보기</h4>'
+        + '<div class="pv__prompt">첨부한 매출 CSV를 정리한다.\n\n1. 날짜는 YYYY-MM-DD로 통일한다.\n2. 금액은 숫자만 남긴다.\n3. 지점 이름은 네 가지로 통일한다.\n4. 중복·음수 행은 지우지 말고 확인필요 시트로 옮긴다.\n5. 요약표를 함께 출력한다.\n6. 고친 칸마다 적용한 규칙을 남긴다.</div>'
+    },
+    1: {
+      eyebrow: 'Preview · KIT 01 · 3장',
+      title: '같은 데이터, 두 가지 요청',
+      html: '<p>“이 데이터 정리해 줘”라고 하면 요약 몇 줄이 오고, 원본은 그대로입니다. 남은 일은 다시 사람 몫입니다.</p>'
+        + '<p>아래처럼 <b>무엇을 남길지, 어떤 형식으로 받을지</b>를 문장에 적으면 결과가 달라집니다.</p>'
+        + '<div class="pv__prompt">첨부한 매출 CSV를 정리한다.\n\n1. 날짜는 YYYY-MM-DD로 통일한다. 비어 있거나 읽을 수 없는 값은 \'미상\'으로 둔다.\n2. 금액은 숫자만 남긴다. \'약 15만원\'은 150000, \'-\'와 \'N/A\'는 빈칸으로 둔다.\n3. 지점 이름은 강남점·서초점·판교점·홍대점 네 가지로 통일한다.\n4. 중복 행과 음수 금액 행은 지우지 말고 \'확인필요\' 시트로 따로 옮긴다.\n5. 지점·카테고리별 매출 합계를 요약표로 함께 출력한다.\n6. 고친 칸마다 어떤 규칙을 적용했는지 목록으로 남긴다.</div>'
+        + '<h4>결과로 받는 것</h4><ol><li>정리 시트 20행 — 날짜 통일, 금액 숫자만</li><li>확인필요 시트 — 중복 2행, 음수 2행</li><li>지점 4곳 × 카테고리 요약표</li></ol>'
+        + '<p style="margin-top:12px">키트에는 이런 프롬프트가 <b>26개</b> 들어 있습니다. 전처리 12 · 보고서 8 · 회의록 6.</p>'
+    },
+    2: {
+      eyebrow: 'Preview · KIT 02 · 2장',
+      title: '이번 달 매출, 세 줄로 말하기',
+      html: '<p>POS에서 내려받은 표는 숫자만 있습니다. 대표에게 필요한 것은 숫자가 아니라 <b>다음에 무엇을 할지</b>입니다.</p>'
+        + '<p>4주 매출을 넣고 이렇게 물으면, 표가 문장이 됩니다.</p>'
+        + '<div class="pv__prompt">첨부한 4주 POS 매출 CSV를 읽고 아래 형식으로만 답한다.\n\n1. 첫 세 줄: 이번 달 매출 요약. (총매출·전월 대비·가장 많이 팔린 메뉴)\n2. 표: 요일 × 시간대별 매출 합계. 가장 낮은 칸에 표시.\n3. 표: 메뉴별 판매량과 매출 기여도 상위 5개.\n4. 마지막 세 줄: 다음 주에 할 일 3가지. 근거가 되는 숫자를 문장 안에 적는다.\n5. 계산이 안 되는 값은 추정하지 말고 \'확인필요\'로 표시한다.</div>'
+        + '<h4>결과로 받는 것</h4><ol><li>매출 3줄 요약</li><li>요일·시간대 표(비어 있는 시간대 표시)</li><li>다음 주 액션 3개</li></ol>'
+        + '<p style="margin-top:12px">리뷰 답글·공지 문구까지 <b>24개</b>의 프롬프트가 들어 있습니다.</p>'
+    },
+    3: {
+      eyebrow: 'Preview · KIT 03 · 5장',
+      title: '말로 시켜서 내 페이지를 만든다',
+      html: '<p>코딩을 배우는 상품이 아닙니다. <b>완성된 템플릿의 글자를 바꾸는</b> 상품입니다. 바꿀 곳이 정해져 있습니다.</p>'
+        + '<div class="pv__prompt">[내 이름과 분야]를 소개하는 개인 브랜드 홈페이지 겸 운영 대시보드를 단일 HTML로 만든다.\n\n1. 상단: 한 줄 소개와 핵심 이력 3개.\n2. 중단: 대표 작업 3개와 진행 상태(진행 중·완료·모집 중).\n3. 하단: 협업·문의 연락처.\n4. 360px 폭에서도 목록과 배지가 깨지지 않게.\n5. 색은 크림 배경에 검정·테라코타 포인트.</div>'
+        + '<h4>만든 뒤 확인할 것</h4><ol><li>360px 폭에서 목록과 배지가 깨지지 않는가</li><li>작업 상태와 이력이 실제와 맞는가</li><li>색·폰트가 내 브랜드와 같은가</li></ol>'
+        + '<p style="margin-top:12px">템플릿 3종과 프롬프트 <b>22개</b>가 들어 있습니다.</p>'
+    }
+  };
+
+  function openPreview(key) {
+    var d = previews[key] || previews[0];
+    pvEyebrow.textContent = d.eyebrow;
+    pvTitle.textContent = d.title;
+    pvBody.innerHTML = d.html;
+    if (typeof pv.showModal === 'function') { pv.showModal(); }
+    else { pv.setAttribute('open', ''); }
+    pvBody.scrollTop = 0;
+  }
+  Array.prototype.slice.call(document.querySelectorAll('.js-preview')).forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      openPreview(btn.getAttribute('data-kit') || '0');
+    });
+  });
+  function closePreview() {
+    if (typeof pv.close === 'function') { pv.close(); }
+    else { pv.removeAttribute('open'); }
+  }
+  document.getElementById('pv-close').addEventListener('click', closePreview);
+  document.getElementById('pv-close-2').addEventListener('click', closePreview);
+  pv.addEventListener('click', function (e) {
+    var r = pv.getBoundingClientRect();
+    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) closePreview();
+  });
+
+  /* ---------- 문의 폼 → 메일 ---------- */
+  var form = document.getElementById('inq');
+  var status = document.getElementById('inq-status');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = document.getElementById('f-name').value.trim();
+    var mail = document.getElementById('f-mail').value.trim();
+    var kit = document.getElementById('f-kit').value;
+    var msg = document.getElementById('f-msg').value.trim();
+    var agree = document.getElementById('f-agree').checked;
+    var okMail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail);
+    if (!name || !mail || !msg || !okMail) {
+      status.textContent = '이름·이메일·문의 내용을 모두 적어 주세요. 이메일 형식을 확인해 주세요.';
+      status.style.color = '#c8451d';
+      (!name ? document.getElementById('f-name') : (!okMail ? document.getElementById('f-mail') : document.getElementById('f-msg'))).focus();
+      return;
+    }
+    if (!agree) {
+      status.textContent = '개인정보 수집·이용에 동의해 주세요.';
+      status.style.color = '#c8451d';
+      document.getElementById('f-agree').focus();
+      return;
+    }
+    var subject = '[AI 키트 문의] ' + kit + ' — ' + name;
+    var body = '관심 상품: ' + kit + '\n이름: ' + name + '\n회신 이메일: ' + mail + '\n\n' + msg + '\n';
+    status.style.color = '';
+    status.textContent = '메일 앱을 엽니다. 보내기 전에 내용을 확인해 주세요.';
+    window.location.href = 'mailto:dbgurtkd@nate.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  });
+
+  /* ---------- 연도 ---------- */
+  document.querySelectorAll('.js-year').forEach(function (el) { el.textContent = new Date().getFullYear(); });
+})();
+</script>
+</body>
+</html>
